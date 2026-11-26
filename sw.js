@@ -1,5 +1,5 @@
 // Network first, cache as fallback so the app still opens offline.
-const CACHE = 'powder-chaser-v1';
+const CACHE = 'powder-chaser-v2';
 self.addEventListener('install', (e) => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (e) => {

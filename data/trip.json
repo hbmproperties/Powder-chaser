@@ -3,19 +3,46 @@
   "resort": "Mammoth Mountain",
   "origin": "LA",
   "item": "Flight option 1",
-  "choice": "Advanced Air, Hawthorne (HHR) → Mammoth, nonstop",
-  "price": 768,
+  "choice": "JSX, Burbank (BUR) → Reno (RNO), nonstop",
+  "price": 818,
   "unit": "person",
-  "detail": "Thu Dec 3, 11:25 AM out; back Sun Dec 6. The only nonstop from LA to Mammoth: JSX, JetBlue and American don't fly there, and nothing flies from Burbank."
+  "detail": "Thu Dec 3, 2:35 PM out; back Sun Dec 6. Then ~3 hr drive on US-395. JSX and JetBlue don't fly to Mammoth; no American option."
  },
  {
   "resort": "Mammoth Mountain",
   "origin": "LA",
   "item": "Flight option 2",
-  "choice": "Advanced Air, HHR → MMH, Fri Dec 4 – Mon Dec 7",
-  "price": 485,
+  "choice": "Southwest, LAX → RNO, nonstop",
+  "price": 737,
   "unit": "person",
-  "detail": "Cheaper date shift Google Flights showed. Check that the Monday flight actually runs."
+  "detail": "Thu Dec 3, 1:15 PM → 2:40 PM; back Sun Dec 6. Then ~3 hr drive."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Flight option 3",
+  "choice": "Delta, LAX → RNO, nonstop",
+  "price": 737,
+  "unit": "person",
+  "detail": "Thu Dec 3, 9:55 AM → 11:33 AM; back Sun Dec 6. Then ~3 hr drive."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Flight option 4",
+  "choice": "United, LAX → RNO, nonstop",
+  "price": 737,
+  "unit": "person",
+  "detail": "Thu Dec 3, 10:40 AM → 12:15 PM; back Sun Dec 6. Then ~3 hr drive."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Flight option 5",
+  "choice": "Advanced Air, Hawthorne (HHR) → Mammoth (MMH), nonstop",
+  "price": 769,
+  "unit": "person",
+  "detail": "Thu Dec 3, 11:25 AM → 12:25 PM; back Sun Dec 6. Only flight into Mammoth itself; Fri Dec 4–Mon Dec 7 shows $485."
  },
  {
   "resort": "Mammoth Mountain",
@@ -24,51 +51,339 @@
   "choice": "The Village Lodge Mammoth (4★, 4.5)",
   "price": 801,
   "unit": "room",
-  "detail": "$267/night × 3, before tax. In the Village, next to the gondola."
+  "detail": "$267/night × 3 nights (Dec 3–6), before tax. In the Village, next to the gondola."
  },
  {
   "resort": "Mammoth Mountain",
   "origin": "LA",
   "item": "Hotel 2",
-  "choice": "The Westin Monache (4★, 4.4)",
+  "choice": "The Westin Monache Resort (4★, 4.4)",
   "price": 1023,
   "unit": "room",
-  "detail": "$341/night × 3, before tax. In the Village, by the gondola."
+  "detail": "$341/night × 3 nights (Dec 3–6), before tax. In the Village, by the gondola."
  },
  {
   "resort": "Mammoth Mountain",
   "origin": "LA",
   "item": "Hotel 3",
   "choice": "Tamarack Lodge & Resort (3★, 4.6)",
-  "price": 678,
+  "price": 780,
   "unit": "room",
-  "detail": "$226/night × 3, before tax. Lakes Basin, short drive or shuttle to the lifts."
+  "detail": "$260/night × 3 nights (Dec 3–6), before tax. Lakes Basin; short drive or shuttle to the lifts."
  },
  {
   "resort": "Mammoth Mountain",
   "origin": "LA",
   "item": "Hotel 4",
-  "choice": "Juniper Springs Resort (condos, 4.4)",
-  "price": 759,
+  "choice": "Heidelberg Inn (3★, 4.5)",
+  "price": 447,
   "unit": "room",
-  "detail": "$253/night × 3, before tax. Next to the Eagle Lodge lift."
+  "detail": "$149/night × 3 nights (Dec 3–6), before tax. In town; free shuttle to the lifts."
  },
  {
   "resort": "Mammoth Mountain",
   "origin": "LA",
   "item": "Hotel 5",
-  "choice": "The Mammoth Creek Inn (3★, 4.4)",
-  "price": 537,
+  "choice": "Juniper Springs Resort (3★, 4.4)",
+  "price": 747,
   "unit": "room",
-  "detail": "$179/night × 3, before tax. South end of town, shuttle to the lifts."
+  "detail": "$249/night × 3 nights (Dec 3–6), before tax. Next to the Eagle Lodge lift."
  },
  {
   "resort": "Mammoth Mountain",
   "origin": "LA",
   "item": "Lift ticket",
   "choice": "3-day adult (Mammoth online)",
-  "price": 295,
+  "price": 398,
   "unit": "person",
-  "detail": "$295 starting Dec 3, $304 starting Dec 4; incl. fees, before tax. Ikon pass covers it with no blackout on these dates (Ikon Base blackouts start Dec 26)."
+  "detail": "$398 starting Thu Dec 3, $406 starting Fri Dec 4; incl. fees, before tax. Ikon Pass covers it with no blackout or reservation on these dates."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Flight option 1",
+  "choice": "American, JFK → RNO, 1 stop (DFW)",
+  "price": 437,
+  "unit": "person",
+  "detail": "Thu Dec 3, 6:40 AM → 12:51 PM; back Sun Dec 6. Then ~3 hr drive. No JetBlue/JSX; nothing flies NYC → Mammoth."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Flight option 2",
+  "choice": "American, JFK → RNO, 1 stop (PHX)",
+  "price": 437,
+  "unit": "person",
+  "detail": "Thu Dec 3, 8:28 AM → 3:39 PM; back Sun Dec 6."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Flight option 3",
+  "choice": "Delta, JFK → RNO, 1 stop (SLC)",
+  "price": 437,
+  "unit": "person",
+  "detail": "Thu Dec 3, 6:40 AM → 11:54 AM; back Sun Dec 6."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Flight option 4",
+  "choice": "United, LGA → RNO, 1 stop (DEN)",
+  "price": 437,
+  "unit": "person",
+  "detail": "Thu Dec 3, 7:15 AM → 12:41 PM; back Sun Dec 6."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Flight option 5",
+  "choice": "Southwest, LGA → RNO, 1 stop (DEN)",
+  "price": 463,
+  "unit": "person",
+  "detail": "Thu Dec 3, 11:30 AM → 9:50 PM; back Sun Dec 6. EWR fares from $554."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 1",
+  "choice": "The Village Lodge Mammoth (4★, 4.5)",
+  "price": 801,
+  "unit": "room",
+  "detail": "$267/night × 3 nights (Dec 3–6), before tax. In the Village, next to the gondola."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 2",
+  "choice": "The Westin Monache Resort (4★, 4.4)",
+  "price": 1023,
+  "unit": "room",
+  "detail": "$341/night × 3 nights (Dec 3–6), before tax. In the Village, by the gondola."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 3",
+  "choice": "Tamarack Lodge & Resort (3★, 4.6)",
+  "price": 780,
+  "unit": "room",
+  "detail": "$260/night × 3 nights (Dec 3–6), before tax. Lakes Basin; short drive or shuttle to the lifts."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 4",
+  "choice": "Heidelberg Inn (3★, 4.5)",
+  "price": 447,
+  "unit": "room",
+  "detail": "$149/night × 3 nights (Dec 3–6), before tax. In town; free shuttle to the lifts."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 5",
+  "choice": "Juniper Springs Resort (3★, 4.4)",
+  "price": 747,
+  "unit": "room",
+  "detail": "$249/night × 3 nights (Dec 3–6), before tax. Next to the Eagle Lodge lift."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Lift ticket",
+  "choice": "3-day adult (Mammoth online)",
+  "price": 398,
+  "unit": "person",
+  "detail": "$398 starting Thu Dec 3, $406 starting Fri Dec 4; incl. fees, before tax. Ikon Pass covers it with no blackout or reservation on these dates."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Flight option 1",
+  "choice": "American, MIA → RNO, 1 stop (PHX)",
+  "price": 669,
+  "unit": "person",
+  "detail": "Thu Dec 3, 7:00 AM → 12:12 PM; back Sun Dec 6. Then ~3 hr drive. No JetBlue/JSX or nonstop."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Flight option 2",
+  "choice": "American, MIA → RNO, 1 stop (DFW)",
+  "price": 669,
+  "unit": "person",
+  "detail": "Thu Dec 3, 5:00 AM → 10:14 AM; back Sun Dec 6."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Flight option 3",
+  "choice": "Alaska, FLL → RNO, 1 stop (SEA)",
+  "price": 653,
+  "unit": "person",
+  "detail": "Thu Dec 3, 8:51 AM → 8:41 PM; back Sun Dec 6. Long day."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Flight option 4",
+  "choice": "Delta, MIA → RNO, 1 stop (SLC)",
+  "price": 669,
+  "unit": "person",
+  "detail": "Thu Dec 3, 6:50 AM → 11:54 AM; back Sun Dec 6."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Flight option 5",
+  "choice": "United, MIA → RNO, 1 stop (DEN)",
+  "price": 669,
+  "unit": "person",
+  "detail": "Thu Dec 3, 7:35 AM → 12:41 PM; back Sun Dec 6."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 1",
+  "choice": "The Village Lodge Mammoth (4★, 4.5)",
+  "price": 801,
+  "unit": "room",
+  "detail": "$267/night × 3 nights (Dec 3–6), before tax. In the Village, next to the gondola."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 2",
+  "choice": "The Westin Monache Resort (4★, 4.4)",
+  "price": 1023,
+  "unit": "room",
+  "detail": "$341/night × 3 nights (Dec 3–6), before tax. In the Village, by the gondola."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 3",
+  "choice": "Tamarack Lodge & Resort (3★, 4.6)",
+  "price": 780,
+  "unit": "room",
+  "detail": "$260/night × 3 nights (Dec 3–6), before tax. Lakes Basin; short drive or shuttle to the lifts."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 4",
+  "choice": "Heidelberg Inn (3★, 4.5)",
+  "price": 447,
+  "unit": "room",
+  "detail": "$149/night × 3 nights (Dec 3–6), before tax. In town; free shuttle to the lifts."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 5",
+  "choice": "Juniper Springs Resort (3★, 4.4)",
+  "price": 747,
+  "unit": "room",
+  "detail": "$249/night × 3 nights (Dec 3–6), before tax. Next to the Eagle Lodge lift."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Lift ticket",
+  "choice": "3-day adult (Mammoth online)",
+  "price": 398,
+  "unit": "person",
+  "detail": "$398 starting Thu Dec 3, $406 starting Fri Dec 4; incl. fees, before tax. Ikon Pass covers it with no blackout or reservation on these dates."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Flight option 1",
+  "choice": "American, ATL → RNO, 2 stops",
+  "price": 955,
+  "unit": "person",
+  "detail": "Thu Dec 3, 1:07 PM → 11:53 PM; back Sun Dec 6. No JetBlue/JSX; American has no 1-stop here."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Flight option 2",
+  "choice": "Frontier, ATL → RNO, 1 stop",
+  "price": 460,
+  "unit": "person",
+  "detail": "Thu Dec 3, 9:40 AM → 4:36 PM (3 hr 43 min layover); back Sun Dec 6. Then ~3 hr drive."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Flight option 3",
+  "choice": "Southwest, ATL → RNO, 1 stop",
+  "price": 1097,
+  "unit": "person",
+  "detail": "Thu Dec 3, 7:35 AM → 11:40 AM; back Sun Dec 6."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Flight option 4",
+  "choice": "Delta, ATL → RNO, nonstop",
+  "price": 1317,
+  "unit": "person",
+  "detail": "Thu Dec 3, 7:42 PM → 9:41 PM; back Sun Dec 6. Only nonstop."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 1",
+  "choice": "The Village Lodge Mammoth (4★, 4.5)",
+  "price": 801,
+  "unit": "room",
+  "detail": "$267/night × 3 nights (Dec 3–6), before tax. In the Village, next to the gondola."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 2",
+  "choice": "The Westin Monache Resort (4★, 4.4)",
+  "price": 1023,
+  "unit": "room",
+  "detail": "$341/night × 3 nights (Dec 3–6), before tax. In the Village, by the gondola."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 3",
+  "choice": "Tamarack Lodge & Resort (3★, 4.6)",
+  "price": 780,
+  "unit": "room",
+  "detail": "$260/night × 3 nights (Dec 3–6), before tax. Lakes Basin; short drive or shuttle to the lifts."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 4",
+  "choice": "Heidelberg Inn (3★, 4.5)",
+  "price": 447,
+  "unit": "room",
+  "detail": "$149/night × 3 nights (Dec 3–6), before tax. In town; free shuttle to the lifts."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 5",
+  "choice": "Juniper Springs Resort (3★, 4.4)",
+  "price": 747,
+  "unit": "room",
+  "detail": "$249/night × 3 nights (Dec 3–6), before tax. Next to the Eagle Lodge lift."
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Lift ticket",
+  "choice": "3-day adult (Mammoth online)",
+  "price": 398,
+  "unit": "person",
+  "detail": "$398 starting Thu Dec 3, $406 starting Fri Dec 4; incl. fees, before tax. Ikon Pass covers it with no blackout or reservation on these dates."
  }
 ]

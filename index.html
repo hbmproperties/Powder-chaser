@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Powder Chaser</title>
+<meta name="description" content="Snow alerts for LA snowboarders: resorts with a nonstop flight from LA, scored every evening.">
+<meta name="theme-color" content="#0b0d10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Powder Chaser">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<style>
+:root{
+  color-scheme:dark;
+  --color-bg:#0b0d10;--color-panel:#15181d;--color-fg:#f2f4f7;--color-fg-muted:#9aa3ad;
+  --color-border-line:#2a2f36;--color-ok:#3ecf8e;--color-warn:#f5b041;
+  --cds-chart-grid:#2a2f36;--cds-chart-muted:#5b636d;
+  --font-anthropic-serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --font-anthropic-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --cds-font-size-title:26px;--cds-font-size-heading:18px;--cds-font-size-body:15px;--cds-font-size-caption:13px;
+  --cds-font-weight-medium:600;
+  --cds-gap-lg:24px;--cds-gap-md:14px;--cds-gap-sm:8px;--cds-pad-lg:18px;--cds-pad-md:12px;--cds-radius:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--color-bg)}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:15px/1.45 var(--font-anthropic-sans);
+  padding:calc(env(safe-area-inset-top) + 18px) calc(env(safe-area-inset-right) + 16px) calc(env(safe-area-inset-bottom) + 32px) calc(env(safe-area-inset-left) + 16px)}
+.pw{margin:0 auto}
+a{color:#7cc4ff}
+.dash-skeleton{color:transparent;background:linear-gradient(90deg,#1b1f25,#242a31,#1b1f25);border-radius:6px}
+.pw-refresh{display:inline-block;margin-top:8px;background:none;border:1px solid var(--color-border-line);color:var(--color-fg-muted);border-radius:999px;padding:4px 12px;font:inherit;font-size:13px}
+
+/* VOICE: terse, like a ski patrol whiteboard.
+   IDEA: the morning snow report board at the base lodge.
+   PICTURE: big cards for the best bets, then the trip, then the ranked board.
+   COLOUR and TYPE: dashboard tokens, serif for big numbers.
+   LAYOUT: one calm column, phone first; details tucked behind taps. */
+.pw{display:grid;gap:var(--cds-gap-lg);max-width:760px}
+.pw h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.1;margin:0}
+.pw h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.pw h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0}
+.pw p,.pw ul,.pw dl,.pw dd{margin:0}
+.pw ul{padding:0;list-style:none}
+.pw-lede{font-size:var(--cds-font-size-heading);line-height:1.35;margin-top:6px!important;text-wrap:balance}
+.pw-muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.pw-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:grid;gap:var(--cds-gap-md);align-content:start}
+.pw-top{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--cds-gap-md)}
+.pw-name{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.1}
+.pw-big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(44px,12vw,64px);line-height:1;font-variant-numeric:tabular-nums}
+.pw-scorebox{text-align:right;white-space:nowrap}
+.pw-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pw-chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);border:1px solid var(--color-border-line);white-space:nowrap}
+.pw-chip.epic,.pw-chip.good{color:var(--color-ok);border-color:currentColor}
+.pw-chip.watch{color:var(--color-warn);border-color:currentColor}
+.pw-chip.none{color:var(--color-fg-muted)}
+.pw-kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}
+.pw-kv dt{color:var(--color-fg-muted)}
+.pw-kv dd{font-weight:var(--cds-font-weight-medium)}
+.pw-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--cds-gap-sm);padding:var(--cds-pad-md) 0;border-block:1px solid var(--color-border-line)}
+.pw-stat b{display:block;font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pw-heads{padding:10px 12px;border-radius:var(--cds-radius);background:color-mix(in srgb,var(--color-warn) 10%,transparent)}
+.pw-more summary{cursor:pointer;font-weight:var(--cds-font-weight-medium);min-height:44px;display:flex;align-items:center}
+.pw-more[open] summary{margin-bottom:var(--cds-gap-sm)}
+.pw-more .pw-kv{font-size:var(--cds-font-size-caption)}
+.pw-more .pw-kv dd{font-weight:400}
+.pw-bar{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--cds-chart-grid);margin-top:var(--cds-gap-sm)}
+.pw-bar span{display:block;height:100%}
+.pw-break{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums;margin-top:6px!important}
+.pw-break b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.pw-total{display:flex;justify-content:space-between;align-items:baseline;gap:var(--cds-gap-md)}
+.pw-total .pw-big{font-size:clamp(36px,10vw,48px)}
+.pw-group{display:grid;gap:4px}
+.pw-rows li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:10px 0;border-bottom:1px solid var(--color-border-line)}
+.pw-rows li:last-child{border-bottom:0}
+.pw-rows .nm{font-weight:var(--cds-font-weight-medium)}
+.pw-rows .pr{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.pw-rows .dt{grid-column:1/-1;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.pw-list{display:grid;gap:var(--cds-gap-md)}
+.pw-score{font-family:var(--font-anthropic-serif);font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.pw-line{font-size:var(--cds-font-size-body)}
+.pw-heat{display:grid;grid-template-columns:minmax(84px,1.5fr) repeat(8,minmax(0,1fr));gap:2px;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;min-height:200px;align-content:start}
+.pw-heat div{padding:7px 1px;text-align:center;border-radius:3px;white-space:nowrap}
+.pw-heat .rn{text-align:left;overflow:hidden;text-overflow:ellipsis;padding-left:0}
+.pw-heat .dh{color:var(--color-fg-muted);line-height:1.2;white-space:pre-line}
+.pw-heat .z{color:var(--color-fg-muted)}
+.pw-heat .hi{color:#fff;font-weight:var(--cds-font-weight-medium)}
+.pw-how ul{padding-left:1.2em;list-style:disc;display:grid;gap:4px}
+.pw-report{display:grid;gap:var(--cds-gap-md)}
+.pw-sec{display:grid;gap:6px}
+.pw-sec-h{font-weight:var(--cds-font-weight-medium)}
+.pw-tiles{display:grid;gap:6px;background:color-mix(in srgb,var(--color-fg) 5%,transparent);border-radius:var(--cds-radius);padding:12px 6px}
+.pw-tile{display:grid;justify-items:center;text-align:center;gap:2px;min-width:0}
+.pw-tile b{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pw-of{color:var(--color-fg-muted)}
+.pw-sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.2}
+.pw-center{text-align:center}
+.pw-bigcard{border-width:2px;border-color:color-mix(in srgb,var(--color-ok) 45%,var(--color-border-line))}
+.pw-ghost{background:transparent;border:1px dashed var(--color-border-line);padding:var(--cds-pad-md) var(--cds-pad-lg);opacity:.75}
+.pw-ghost .pw-badge{opacity:.6}
+.pw-namerow{display:flex;align-items:center;gap:10px;min-width:0}
+.pw-badge{flex:none;width:40px;height:40px;border-radius:10px;position:relative;overflow:hidden;display:flex;justify-content:center;align-items:flex-start;padding-top:6px;color:#fff;font:700 12px/1 var(--font-anthropic-sans);letter-spacing:.03em;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
+.pw-badge svg{position:absolute;left:0;bottom:0;width:100%;height:58%}
+.pw-badge.lg{width:52px;height:52px;border-radius:13px;font-size:15px;padding-top:8px}
+.pw-strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+.pw-day{display:grid;justify-items:center;gap:1px;padding:7px 1px;border-radius:8px;background:color-mix(in srgb,var(--color-fg) 5%,transparent);font-size:var(--cds-font-size-caption)}
+.pw-day b{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pw-day.big{background:color-mix(in srgb,#2e8fe0 28%,transparent)}
+</style>
+</head>
+<body>
+<div class="pw">
+  <header id="top">
+    <h1>Powder Watch</h1>
+    <p class="pw-lede"><span data-draw="lede" class="dash-skeleton" data-source="summary" data-field="headline" data-row="0">—</span></p>
+    <p class="pw-muted" style="margin-top:6px">Snowboard resorts with a nonstop flight from LA. Updated every evening around 8 PM, last on <span data-draw="updated" data-source="summary" data-field="updated" data-row="0">—</span>.</p>
+    <button class="pw-refresh" type="button" onclick="dash.reload()">Refresh</button>
+  </header>
+
+  <section id="best" aria-labelledby="best-h" style="display:grid;gap:var(--cds-gap-md)">
+    <h2 id="best-h">Best bets</h2>
+    <p id="best-none" class="pw-muted" hidden>No resort scores Good or Epic right now. The closest options are ranked below.</p>
+    <div class="pw-list" data-draw="bigcards" data-source="resorts forecast summary" style="min-height:120px"></div>
+  </section>
+
+  <section id="trip" class="pw-card" aria-labelledby="trip-h">
+    <div>
+      <h2 id="trip-h">Trip prices</h2>
+      <p class="pw-muted"><span data-draw="tripwin" data-source="summary" data-field="window" data-row="0">—</span> · <span data-draw="priced" data-source="summary" data-field="priced" data-row="0">—</span></p>
+    </div>
+    <p id="trip-none" class="pw-muted" hidden>No trip priced today. Prices come in when a resort scores Good or Epic and a nonstop flight runs on the trip dates.</p>
+    <div id="trip-body" style="display:grid;gap:var(--cds-gap-lg)">
+      <div class="pw-total" data-draw="ttotal"></div>
+      <div class="pw-group"><h3>Flights</h3><ul class="pw-rows" data-draw="tflights"></ul></div>
+      <div class="pw-group"><h3>Top 5 hotels</h3><ul class="pw-rows" data-draw="thotels"></ul></div>
+      <div class="pw-group"><h3>Lift ticket</h3><ul class="pw-rows" data-draw="tlift"></ul></div>
+    </div>
+  </section>
+
+  <section id="resorts" aria-labelledby="resorts-h" style="display:grid;gap:var(--cds-gap-md)">
+    <h2 id="resorts-h">All resorts, ranked</h2>
+    <div class="pw-list" data-draw="cards" data-source="resorts forecast" style="min-height:300px"></div>
+  </section>
+
+  <section id="forecast" class="pw-card" aria-labelledby="fc-h">
+    <div>
+      <h2 id="fc-h">Snow forecast</h2>
+      <p class="pw-muted">Inches per day at mid-mountain, next 8 days. A dash means not in the forecast yet.</p>
+    </div>
+    <div class="pw-heat" data-draw="heat" data-source="forecast" role="img" aria-label="Daily snowfall forecast by resort"></div>
+  </section>
+
+  <details id="how" class="pw-card pw-how pw-more">
+    <summary>How the score works</summary>
+    <ul>
+      <li><b>New snow, 30 points.</b> Biggest 72-hour total in the next 10 days. Under 12" never triggers an alert.</li>
+      <li><b>Base, 20.</b> Under 18" scores zero.</li>
+      <li><b>Terrain open, 25.</b> Share of the mountain open now.</li>
+      <li><b>Snow quality, 15.</b> Cold storms score high; rain or crust scores low.</li>
+      <li><b>Wind, 5</b> and <b>crowds, 5.</b> Gusty days and holidays score low.</li>
+      <li><b>Levels:</b> Epic 75+, Good 60–74 (trip gets priced), Watch 45–59. A nonstop flight has to run on the trip dates, and the alert drops a level if the roads look bad on arrival.</li>
+      <li>Snowboard-friendly resorts only, so Alta and Deer Valley are left out.</li>
+    </ul>
+  </details>
+</div>
+<script src="d3.min.js"></script>
+<script>
+window.dash = (() => {
+  const FILES = { resorts: 'data/resorts.json', forecast: 'data/forecast.json', trip: 'data/trip.json', summary: 'data/summary.json' };
+  const state = {}; const draws = [];
+  for (const k in FILES) state[k] = { status: 'loading', data: [] };
+  const run = (name, fn) => document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => { try { fn(el); } catch (e) { console.error(name, e); } });
+  const redraw = () => draws.forEach(([n, f]) => run(n, f));
+  let last = 0;
+  const load = () => {
+    last = Date.now();
+    return Promise.all(Object.entries(FILES).map(([k, u]) =>
+      fetch(u + '?t=' + Date.now(), { cache: 'no-store' })
+        .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then((d) => { state[k] = { status: 'ok', data: Array.isArray(d) ? d : [] }; })
+        .catch(() => { if (state[k].status !== 'ok') state[k] = { status: 'error', data: [] }; })
+    )).then(redraw);
+  };
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - last > 10 * 60 * 1000) load(); });
+  load();
+  return {
+    colors: ['#4ea8ff', '#3ecf8e', '#f5b041', '#c084fc', '#f87171', '#94a3b8'],
+    data: (n) => state[n] || { status: 'error', data: [] },
+    draw: (name, fn) => { draws.push([name, fn]); run(name, fn); },
+    reload: load,
+  };
+})();
+</script>
+<script>
+{
+  const FACT = [['s_snow','Snow'],['s_base','Base'],['s_terrain','Terrain'],['s_quality','Quality'],['s_wind','Wind'],['s_crowds','Crowds']];
+  const col = (i) => { const c = dash.colors || []; return c.length ? c[i % c.length] : 'var(--cds-chart-muted)'; };
+  const h = (tag, cls, text, attrs) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    if (attrs) for (const k in attrs) if (attrs[k] != null) e.setAttribute(k, attrs[k]);
+    return e;
+  };
+  const enc = (v) => String(v).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D');
+  const mk = (src, field, key, val) => ({ 'data-source': src, 'data-field': field, 'data-where': key + '=' + enc(val) });
+  const rk = (field, row) => mk('resorts', field, 'resort', row.resort);
+  const lvl = (l) => { l = String(l || '').toLowerCase(); return l === 'epic' ? 'epic' : l === 'good' ? 'good' : l === 'watch' ? 'watch' : 'none'; };
+  const inch = (v) => (v == null || v === '' ? '—' : (Math.round(Number(v) * 10) / 10) + '"');
+  const pct = (v) => (v == null || v === '' ? '—' : Number(v) + '%');
+  const money = d3.format('$,.0f');
+  const parseDay = d3.utcParse('%Y-%m-%d');
+  const settle = (el, st) => { if (st !== 'loading') el.classList.remove('dash-skeleton'); };
+  const setMark = (el, m) => { for (const k in m) el.setAttribute(k, m[k]); };
+  const LATER = 'Checked in the evening run';
+  const BADGE_FOR = { 'Mammoth Mountain': '#007DBE', 'Jackson Hole': '#A51E24', 'Vail': '#006CD1', 'Snowbird': '#00838F', 'Steamboat': '#D9531E', 'Palisades Tahoe': '#0B2A5B', 'Park City': '#7A1F5C', 'Big Sky': '#1F2328', 'Sun Valley': '#B07A00', 'Aspen Snowmass': '#2F6B3F', 'Breckenridge': '#5A6B7B', 'Telluride': '#5B2C83', 'Heavenly': '#2E6DA4' };
+  const PEAK = {
+    'Mammoth Mountain': 'M0 24 L0 17 C6 15 9 7 20 6 C31 7 34 15 40 17 L40 24 Z',
+    'Jackson Hole': 'M0 24 L0 18 L7 10 L10 14 L15 3 L19 11 L23 6 L28 13 L32 9 L40 18 L40 24 Z',
+    'Big Sky': 'M0 24 L0 20 L9 15 L24 2 L31 12 L40 16 L40 24 Z',
+    'Snowbird': 'M0 24 L0 16 L9 6 L15 12 L20 9 L25 12 L31 5 L40 15 L40 24 Z',
+    'Steamboat': 'M0 24 L0 18 C5 14 9 12 15 13 C20 9 27 8 33 12 C36 13 38 14 40 15 L40 24 Z',
+    'Palisades Tahoe': 'M0 24 L0 17 L6 12 L8 8 L11 9 L13 5 L16 7 L19 4 L22 8 L26 7 L33 13 L40 15 L40 24 Z',
+    'Park City': 'M0 24 L0 17 C4 14 7 14 10 15 C13 12 17 12 20 14 C23 11 28 11 31 13 C34 12 37 13 40 15 L40 24 Z',
+    'Vail': 'M0 24 L0 12 L5 9 C10 16 15 16 20 9 C25 16 30 16 35 9 L40 12 L40 24 Z',
+    'Sun Valley': 'M0 24 L0 20 C8 18 13 6 21 5 C28 6 32 16 40 19 L40 24 Z',
+    'Aspen Snowmass': 'M0 24 L0 18 L5 12 L9 16 L15 8 L19 14 L25 6 L29 13 L34 9 L40 16 L40 24 Z',
+    'Breckenridge': 'M0 24 L0 17 L4 10 L8 15 L12 8 L16 14 L20 7 L24 13 L28 7 L32 13 L36 9 L40 15 L40 24 Z',
+    'Telluride': 'M0 24 L0 4 L5 6 L8 17 L32 17 L35 6 L40 4 L40 24 Z',
+    'Heavenly': 'M0 24 L0 15 L10 8 L17 12 L25 4 L34 12 L40 14 L40 19 L0 19 Z'
+  };
+  const BADGE = ['#1d4ed8', '#0f766e', '#7c3aed', '#b91c1c', '#0369a1', '#15803d', '#c2410c', '#334155', '#a21caf', '#4d7c0f'];
+  const hashI = (s) => { let x = 7; for (const c of String(s)) x = (x * 31 + c.charCodeAt(0)) >>> 0; return x; };
+  const initials = (n) => { const w = String(n).split(/\s+/).filter(Boolean); return (w.length > 1 ? w[0][0] + w[1][0] : String(n).slice(0, 2)).toUpperCase(); };
+  const badge = (name, big) => {
+    const b = h('span', 'pw-badge' + (big ? ' lg' : ''), initials(name), { 'aria-hidden': 'true' });
+    b.style.background = BADGE_FOR[name] || BADGE[hashI(name) % BADGE.length];
+    const NS = 'http://www.w3.org/2000/svg';
+    const s = document.createElementNS(NS, 'svg');
+    s.setAttribute('viewBox', '0 0 40 24');
+    s.setAttribute('preserveAspectRatio', 'none');
+    const ridge = document.createElementNS(NS, 'path');
+    ridge.setAttribute('d', PEAK[name] || 'M0 24 L11 9 L17 15 L26 3 L40 24 Z');
+    ridge.setAttribute('fill', 'rgba(255,255,255,0.88)');
+    s.append(ridge);
+    if (name === 'Heavenly') {
+      const lake = document.createElementNS(NS, 'rect');
+      lake.setAttribute('x', '0'); lake.setAttribute('y', '19'); lake.setAttribute('width', '40'); lake.setAttribute('height', '5');
+      lake.setAttribute('fill', '#8fd3ff');
+      s.append(lake);
+    }
+    b.append(s);
+    return b;
+  };
+
+  const summaryText = (name, field, fmt) => dash.draw(name, (el) => {
+    const s = dash.data('summary');
+    settle(el, s.status);
+    const v = s.status === 'ok' && s.data[0] ? s.data[0][field] : null;
+    el.textContent = v == null || v === '' ? '—' : (fmt ? fmt(v) : String(v));
+  });
+  summaryText('lede', 'headline');
+  summaryText('updated', 'updated', (v) => { const d = parseDay(v); return d ? d3.utcFormat('%b %-d')(d) : String(v); });
+  summaryText('tripwin', 'window');
+  summaryText('priced', 'priced');
+
+  const topDraw = (name, fn) => dash.draw(name, (el) => {
+    const s = dash.data('summary'), r = dash.data('resorts');
+    settle(el, s.status === 'loading' || r.status === 'loading' ? 'loading' : 'ok');
+    if (s.status !== 'ok' || r.status !== 'ok' || !r.data.length) { el.replaceChildren(); el.textContent = '—'; return; }
+    const sum = s.data[0] || {};
+    fn(el, r.data.find((x) => x.resort === sum.top_resort) || r.data[0]);
+  });
+  const topField = (name, field, fmt) => topDraw(name, (el, row) => {
+    const v = row[field];
+    if (v == null || v === '') { el.textContent = LATER; return; }
+    setMark(el, rk(field, row));
+    el.textContent = fmt ? fmt(v) : String(v);
+  });
+  const bar = (row) => {
+    const b = h('div', 'pw-bar', null, { role: 'img', 'aria-label': 'Score ' + row.score + ' of 100: ' + FACT.map(([f, n]) => n + ' ' + (row[f] ?? 0)).join(', ') });
+    FACT.forEach(([f], i) => { const s = h('span'); s.style.width = (Number(row[f]) || 0) + '%'; s.style.background = col(i); b.append(s); });
+    return b;
+  };
+  const breakdown = (row) => {
+    const p = h('p', 'pw-break');
+    FACT.forEach(([f, n], i) => { if (i) p.append(' · '); p.append(n + ' '); p.append(h('b', null, String(row[f] ?? 0), rk(f, row))); });
+    return p;
+  };
+  const tripRows = (filter) => {
+    const t = dash.data('trip');
+    return t.status === 'ok' ? t.data.filter(filter) : [];
+  };
+  const rowItem = (r, rank) => {
+    const li = h('li');
+    const nm = h('span', 'nm', (rank ? rank + '. ' : '') + (r.choice || r.item));
+    li.append(nm, h('span', 'pr', r.price == null ? '—' : money(Number(r.price)), mk('trip', 'price', 'item', r.item)));
+    if (r.detail) li.append(h('span', 'dt', r.detail));
+    return li;
+  };
+  dash.draw('ttotal', (el) => {
+    const t = dash.data('trip');
+    const none = document.getElementById('trip-none'), body = document.getElementById('trip-body');
+    if (t.status === 'loading') { el.replaceChildren(); return; }
+    const all = t.status === 'ok' ? t.data : [];
+    if (none) none.hidden = all.length > 0;
+    if (body) body.style.display = all.length ? 'grid' : 'none';
+    const tot = all.find((r) => /^total/i.test(r.item));
+    if (!tot) { el.replaceChildren(); return; }
+    const left = h('div');
+    left.append(h('h3', null, 'Estimated total'), h('p', 'pw-muted', [tot.choice, tot.detail].filter(Boolean).join(' · ')));
+    el.replaceChildren(left, h('span', 'pw-big', money(Number(tot.price)), mk('trip', 'price', 'item', tot.item)));
+  });
+  dash.draw('tflights', (el) => { el.replaceChildren(...tripRows((r) => /^flight/i.test(r.item)).map((r) => rowItem(r))); });
+  dash.draw('thotels', (el) => { el.replaceChildren(...tripRows((r) => /^hotel/i.test(r.item)).map((r, i) => rowItem(r, i + 1))); });
+  dash.draw('tlift', (el) => { el.replaceChildren(...tripRows((r) => /^lift/i.test(r.item)).map((r) => rowItem(r))); });
+
+  const frac = (row, a, b) => {
+    const s = h('b');
+    if (row[a] == null && row[b] == null) { s.textContent = '—'; return s; }
+    s.append(h('span', null, row[a] == null ? '—' : String(row[a]), row[a] == null ? null : rk(a, row)), h('span', 'pw-of', '/' + (row[b] == null ? '—' : String(row[b])), row[b] == null ? null : rk(b, row)));
+    return s;
+  };
+  const tile = (valEl, label, sub) => { const d = h('div', 'pw-tile'); d.append(valEl, h('span', 'pw-muted', label)); if (sub) d.append(h('span', 'pw-sub', sub)); return d; };
+  const val = (row, f, fmt) => h('b', null, row[f] == null || row[f] === '' ? '—' : (fmt ? fmt(row[f]) : String(row[f])), row[f] == null || row[f] === '' ? null : rk(f, row));
+  const sec = (title, ...tiles) => {
+    const s = h('div', 'pw-sec');
+    s.append(h('p', 'pw-sec-h', title));
+    const g = h('div', 'pw-tiles');
+    g.style.gridTemplateColumns = 'repeat(' + tiles.length + ',minmax(0,1fr))';
+    g.append(...tiles);
+    s.append(g);
+    return s;
+  };
+  const report = (row, fc) => {
+    const wrap = h('div', 'pw-report');
+    const days = fc.filter((d) => d.resort === row.resort).sort((a, b) => (a.day < b.day ? -1 : 1)).slice(0, 8);
+    const fsec = h('div', 'pw-sec');
+    const fh = h('p', 'pw-sec-h');
+    fh.append('Forecasted snow');
+    if (row.snow8_in != null) { fh.append(' · '); fh.append(h('span', null, inch(row.snow8_in), rk('snow8_in', row))); fh.append(' in 8 days'); }
+    fsec.append(fh);
+    if (days.length) {
+      const strip = h('div', 'pw-strip');
+      days.forEach((d) => {
+        const dt = parseDay(d.day);
+        const c = h('div', 'pw-day');
+        const v = d.inches;
+        if (v != null && Number(v) >= 6) c.classList.add('big');
+        c.append(
+          h('b', null, v == null ? '–' : inch(v), v == null ? null : { 'data-source': 'forecast', 'data-field': 'inches', 'data-where': 'resort=' + enc(row.resort) + '&day=' + enc(d.day) }),
+          h('span', null, dt ? d3.utcFormat('%a')(dt) : String(d.day)),
+          h('span', 'pw-sub', dt ? d3.utcFormat('%-d')(dt) : ''));
+        strip.append(c);
+      });
+      fsec.append(strip);
+    } else {
+      fsec.append(h('p', 'pw-muted', row.snow_note || 'No daily forecast yet'));
+    }
+    wrap.append(fsec);
+    wrap.append(sec('Terrain', tile(frac(row, 'lifts_open', 'lifts_total'), 'Lifts open'), tile(frac(row, 'runs_open', 'runs_total'), 'Runs open'), tile(val(row, 'open_pct', pct), 'Terrain open')));
+    wrap.append(sec('Parks & pipes', tile(frac(row, 'parks_open', 'parks_total'), 'Parks open'), tile(frac(row, 'pipes_open', 'pipes_total'), 'Pipes open')));
+    const depth = sec('Snow depths', tile(val(row, 'base_in', inch), 'Base', row.base_surface), tile(val(row, 'mid_in', inch), 'Middle', row.mid_surface), tile(val(row, 'summit_in', inch), 'Summit', row.summit_surface));
+    if (row.pct_avg != null) {
+      const p = h('p', 'pw-muted pw-center');
+      p.append(h('span', null, row.pct_avg + '%', rk('pct_avg', row)), ' of average depth for this date');
+      depth.append(p);
+    }
+    wrap.append(depth);
+    return wrap;
+  };
+
+  const isBig = (row) => /^(epic|good)$/i.test(String(row.level || ''));
+  const slug = (n) => 'r-' + String(n).toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  const detailsKv = (row) => {
+    const kv = h('dl', 'pw-kv');
+    [['Biggest day', 'peak_day', row.peak_in != null ? row.peak_day + ' (' + inch(row.peak_in) + ')' : null],
+     ['Flights', 'nonstop', [row.gateway, row.flight, row.nonstop].filter(Boolean).join(' · ')],
+     ['Status', 'status', [row.status, row.report ? 'report ' + row.report : null].filter(Boolean).join(' · ')],
+     ['Roads', 'access_note', row.access_risk ? row.access_risk + (row.access_note ? ': ' + row.access_note : '') : null],
+     ['Upper mountain', 'upper_terrain', row.upper_terrain],
+     ['Bluebird day', 'bluebird', row.bluebird],
+     ['Getting there', 'transfer', row.transfer],
+     ['Parking', 'parking', row.parking],
+     ['Snowboarding', 'park', [row.park, row.flats].filter(Boolean).join(' ') || null],
+     ['Pass note', 'pass_note', row.pass_note]
+    ].forEach(([label, f, v]) => { if (v) kv.append(h('dt', null, label), h('dd', null, v, rk(f, row))); });
+    return kv;
+  };
+  const chipsFor = (row) => {
+    const chips = h('div', 'pw-chips');
+    chips.append(h('span', 'pw-chip ' + lvl(row.level), row.level, rk('level', row)));
+    if (row.pass) chips.append(h('span', 'pw-chip', row.pass, rk('pass', row)));
+    return chips;
+  };
+
+  dash.draw('bigcards', (el) => {
+    const r = dash.data('resorts'), sd = dash.data('summary'), fcd = dash.data('forecast');
+    const none = document.getElementById('best-none');
+    if (r.status !== 'ok') { el.replaceChildren(h('p', 'pw-muted', r.status === 'error' ? 'Resort data didn\'t load.' : '')); return; }
+    const sum = sd.status === 'ok' && sd.data[0] ? sd.data[0] : {};
+    const fc = fcd.status === 'ok' ? fcd.data : [];
+    const rows = r.data.filter(isBig).sort((a, b) => (Number(a.rank) || 99) - (Number(b.rank) || 99));
+    if (none) none.hidden = rows.length > 0;
+    el.replaceChildren(...rows.map((row) => {
+      const isTop = row.resort === sum.top_resort;
+      const card = h('article', 'pw-card pw-bigcard', null, { id: 'best-' + slug(row.resort).slice(2) });
+      const left = h('div');
+      const nameRow = h('div', 'pw-namerow');
+      nameRow.append(badge(row.resort, true), h('h3', 'pw-name', row.resort, rk('resort', row)));
+      left.append(nameRow, chipsFor(row));
+      const right = h('div', 'pw-scorebox');
+      right.append(h('span', 'pw-big', String(row.score), rk('score', row)), h('span', 'pw-muted', ' /100'));
+      const top = h('div', 'pw-top'); top.append(left, right);
+      const kv = h('dl', 'pw-kv');
+      const storm = isTop && sum.storm ? h('dd', null, sum.storm, { 'data-source': 'summary', 'data-field': 'storm', 'data-row': '0' })
+        : h('dd', null, row.peak_in != null ? row.peak_day + ' (' + inch(row.peak_in) + ')' : '—', rk('peak_day', row));
+      const trip = isTop && sum.window ? h('dd', null, sum.window, { 'data-source': 'summary', 'data-field': 'window', 'data-row': '0' })
+        : h('dd', null, 'Not priced yet');
+      kv.append(h('dt', null, 'Storm'), storm, h('dt', null, 'Trip'), trip);
+      card.append(top, kv);
+      if (row.access_note) {
+        const hp = h('p', 'pw-heads');
+        hp.append(h('b', null, 'Heads up: '), h('span', null, row.access_note, rk('access_note', row)));
+        card.append(hp);
+      }
+      card.append(h('p', 'pw-line', row.note, rk('note', row)), report(row, fc));
+      const more = h('details', 'pw-more');
+      more.append(h('summary', null, 'Mountain details'), detailsKv(row), bar(row), breakdown(row));
+      card.append(more);
+      if (isTop && sum.confidence) card.append(h('p', 'pw-muted', sum.confidence, { 'data-source': 'summary', 'data-field': 'confidence', 'data-row': '0' }));
+      return card;
+    }));
+  });
+
+  dash.draw('cards', (el) => {
+    const r = dash.data('resorts');
+    const fcd = dash.data('forecast');
+    const fc = fcd.status === 'ok' ? fcd.data : [];
+    if (r.status !== 'ok') { el.replaceChildren(h('p', 'pw-muted', r.status === 'error' ? 'Resort data didn\'t load.' : '')); return; }
+    const rows = r.data.slice().sort((a, b) => (Number(a.rank) || 99) - (Number(b.rank) || 99));
+    el.replaceChildren(...rows.map((row) => {
+      if (isBig(row)) {
+        const ghost = h('article', 'pw-card pw-ghost', null, { id: slug(row.resort) });
+        const nameRow = h('div', 'pw-namerow');
+        nameRow.append(badge(row.resort), h('h3', null, row.resort));
+        ghost.append(nameRow, h('p', 'pw-muted', 'Moved up to Best bets ↑'));
+        return ghost;
+      }
+      const card = h('article', 'pw-card', null, { id: slug(row.resort) });
+      const left = h('div');
+      const nameRow = h('div', 'pw-namerow');
+      nameRow.append(badge(row.resort), h('h3', null, row.resort));
+      left.append(nameRow, chipsFor(row));
+      const right = h('div', 'pw-scorebox');
+      right.append(h('span', 'pw-score', String(row.score), rk('score', row)));
+      const top = h('div', 'pw-top'); top.append(left, right);
+      const more = h('details', 'pw-more');
+      more.append(h('summary', null, 'More'), detailsKv(row), bar(row), breakdown(row));
+      card.append(top, h('p', 'pw-line', row.note, rk('note', row)), report(row, fc), more);
+      return card;
+    }));
+  });
+
+  dash.draw('heat', (el) => {
+    const f = dash.data('forecast');
+    if (f.status !== 'ok') { el.replaceChildren(h('div', 'pw-muted rn', f.status === 'error' ? 'Forecast didn\'t load.' : '')); return; }
+    const days = Array.from(new Set(f.data.map((d) => d.day))).sort().slice(0, 8);
+    const names = Array.from(new Set(f.data.map((d) => d.resort)));
+    const byKey = new Map(f.data.map((d) => [d.resort + '|' + d.day, d.inches]));
+    const cells = [h('div', 'rn dh', '')];
+    days.forEach((d) => { const dt = parseDay(d); cells.push(h('div', 'dh', dt ? d3.utcFormat('%a')(dt).slice(0, 2) + '\n' + d3.utcFormat('%-d')(dt) : d)); });
+    names.forEach((n) => {
+      cells.push(h('div', 'rn', n));
+      days.forEach((d) => {
+        const v = byKey.get(n + '|' + d);
+        if (v == null || v === '') { cells.push(h('div', 'z', '–')); return; }
+        const num = Number(v);
+        const c = h('div', num >= 10 ? 'hi' : num === 0 ? 'z' : null, num >= 10 ? String(Math.round(num)) : String(Math.round(num * 10) / 10),
+          { 'data-source': 'forecast', 'data-field': 'inches', 'data-where': 'resort=' + enc(n) + '&day=' + enc(d) });
+        if (num > 0) c.style.background = 'color-mix(in srgb, ' + col(0) + ' ' + Math.round(12 + Math.min(1, num / 20) * 78) + '%, transparent)';
+        cells.push(c);
+      });
+    });
+    el.replaceChildren(...cells);
+  });
+}
+</script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
+</body>
+</html>

@@ -279,6 +279,7 @@
     const left = h('div'); left.append(nameRow(r, big), chips(r));
     top.append(left, scoreBox(r, big));
     c.append(top, spectrum(r), routeLine(r));
+    if (r.report) c.append(h('p', 'pw-route', 'Snow report: ' + r.report));
     if (!scored(r)) { c.append(h('p', 'pw-muted', 'Conditions come in with the evening run (about 8 PM Pacific).')); return c; }
     if (r.cap && r.cap_reason && TIERS.indexOf(tierOf({ ...r, cap: null })) > TIERS.indexOf(r.cap)) c.append(h('p', 'pw-heads', 'Held at ' + r.cap + ': ' + r.cap_reason));
     if (big && r.access_note) { const p = h('p', 'pw-heads'); p.append(h('b', null, 'Heads up: '), r.access_note); c.append(p); }

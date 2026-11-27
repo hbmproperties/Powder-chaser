@@ -1,14 +1,14 @@
 [
  {
   "updated": "2026-11-26",
-  "headline": "Mammoth is Firing: a cold Sierra storm Mon night–Wed should bring about 2 feet on a 30\" base with half the mountain open. Everywhere else is Corduroy or Bail.",
+  "headline": "Nothing is Firing tonight: Mammoth's Mon–Wed storm shrank to about 18\" and drops to Corduroy (68); Kirkwood and Brighton are Corduroy, everything else Bail.",
   "top_resort": "Mammoth Mountain",
-  "level": "Firing",
-  "score": 75,
+  "level": "Corduroy",
+  "score": 68,
   "storm": "Mon Nov 30 – Wed Dec 2",
-  "window": "Thu Dec 3 – Sun Dec 6",
-  "confidence": "Medium: sources range 21–29\" for Mammoth; more storms possible Dec 4–6.",
-  "priced": "Prices checked Nov 26 from LA, NYC, Miami and Atlanta, per person.",
-  "epic_alert": "Kirkwood 68/100 Corduroy · 28\" Sun–Tue (Sugar Bowl 24\", Mammoth Firing 75)"
+  "window": "Not priced today",
+  "confidence": "Medium: OnTheSnow 18\" vs snow-forecast ~11\" through Tue night for Mammoth.",
+  "priced": "Nothing priced tonight (no resort Firing or Bottomless).",
+  "epic_alert": null
  }
 ]

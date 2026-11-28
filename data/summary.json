@@ -1,13 +1,13 @@
 [
  {
-  "updated": "2026-11-26",
-  "headline": "Nothing is Firing tonight: Mammoth's Mon–Wed storm shrank to about 18\" and drops to Corduroy (68); Kirkwood and Brighton are Corduroy, everything else Bail.",
-  "top_resort": "Mammoth Mountain",
+  "updated": "2026-11-27",
+  "headline": "Nothing is Firing tonight: Kirkwood (60) and Mammoth (55) are Corduroy and everything else rideable is Bail. Mammoth's Mon–Tue storm has dropped to about 8\", and Kirkwood is scored on yesterday's forecast.",
+  "top_resort": "Kirkwood",
   "level": "Corduroy",
-  "score": 68,
-  "storm": "Mon Nov 30 – Wed Dec 2",
+  "score": 60,
+  "storm": "Sun Nov 29 – Tue Dec 1 (Kirkwood, Nov 26 forecast)",
   "window": "Not priced today",
-  "confidence": "Medium: OnTheSnow 18\" vs snow-forecast ~11\" through Tue night for Mammoth.",
+  "confidence": "Low: most OnTheSnow 8-day forecasts came back months stale tonight. Kirkwood had no fresh forecast at all, and Mammoth's ~8\" comes from snow-forecast.com alone.",
   "priced": "Nothing priced tonight (no resort Firing or Bottomless).",
   "epic_alert": null
  }

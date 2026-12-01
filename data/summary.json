@@ -1,13 +1,13 @@
 [
  {
-  "updated": "2026-11-29",
-  "headline": "Nothing is Firing tonight: Kirkwood (58) is the only rideable Corduroy for snowboarders; everything else is Bail, and Sugar Bowl's 14\" Sun–Tue storm lands on a mostly closed mountain.",
+  "updated": "2026-11-30",
+  "headline": "Nothing is Firing tonight: Kirkwood (54) leads the snowboard-friendly resorts at Bail, and Utah's ~13–17\" Thu–Sat storm lands on mountains that are barely open.",
   "top_resort": "Kirkwood",
-  "level": "Corduroy",
-  "score": 58,
-  "storm": "Sun Nov 29 – Tue Dec 1 (~16\" Kirkwood per OnTheSnow 5-day; Sugar Bowl 14\", Palisades 7\")",
+  "level": "Bail",
+  "score": 54,
+  "storm": "Thu Dec 3 – Sat Dec 5, Wasatch (~17\" Snowbird/Alta, 14\" Solitude, 13\" Park City per OnTheSnow); Tahoe's Sun–Tue storm under-delivered",
   "window": "Not priced today",
-  "confidence": "Low: OnTheSnow 8-day forecasts were stale for most resorts again. 22 resorts got a fresh forecast (7 OnTheSnow, 13 snow-forecast.com, 2 from OnTheSnow 5-day boxes); 19 others (incl. Mammoth, the Colorado I-70 resorts, Steamboat, Northstar, Big Bear, Alyeska) keep older figures.",
+  "confidence": "Low: OnTheSnow 8-day forecasts stale for most resorts; 17 got fresh daily numbers (7 OnTheSnow, 10 snow-forecast.com). Snow-forecast tables were unreadable for Colorado and the Northeast (summaries show only dustings), and failed for Palisades, Heavenly, Kirkwood, Brighton, Snowbasin, Keystone, Steamboat, Crested Butte, Aspen, Taos, Bachelor, Alyeska, Big Bear.",
   "priced": "Nothing priced tonight (no resort Firing or Bottomless).",
   "epic_alert": null
  }

@@ -1,13 +1,13 @@
 [
  {
-  "updated": "2026-11-30",
-  "headline": "Nothing is Firing tonight: Kirkwood (54) leads the snowboard-friendly resorts at Bail, and Utah's ~13–17\" Thu–Sat storm lands on mountains that are barely open.",
-  "top_resort": "Kirkwood",
+  "updated": "2026-12-01",
+  "headline": "Nothing is Firing tonight: Mammoth Mountain (52) leads the snowboard-friendly resorts at Bail; Solitude's ~20\" Thu–Fri storm lands on a mountain only ~10% open, and Tahoe/Kirkwood get ~11\" Tue–Thu.",
+  "top_resort": "Mammoth Mountain",
   "level": "Bail",
-  "score": 54,
-  "storm": "Thu Dec 3 – Sat Dec 5, Wasatch (~17\" Snowbird/Alta, 14\" Solitude, 13\" Park City per OnTheSnow); Tahoe's Sun–Tue storm under-delivered",
+  "score": 52,
+  "storm": "Thu Dec 3 – Sat Dec 5, Wasatch (OnTheSnow: ~20\" Solitude; snow-forecast shows only ~5\" Snowbird); Tue–Thu Dec 1–3 Tahoe ~11\" Kirkwood/Sugar Bowl, ~7.5\" Mammoth",
   "window": "Not priced today",
-  "confidence": "Low: OnTheSnow 8-day forecasts stale for most resorts; 17 got fresh daily numbers (7 OnTheSnow, 10 snow-forecast.com). Snow-forecast tables were unreadable for Colorado and the Northeast (summaries show only dustings), and failed for Palisades, Heavenly, Kirkwood, Brighton, Snowbasin, Keystone, Steamboat, Crested Butte, Aspen, Taos, Bachelor, Alyeska, Big Bear.",
+  "confidence": "Low: OnTheSnow forecasts stale for most resorts and ski reports stale everywhere except Beaver Creek, Keystone, Sun Valley, Mt. Baker; no fresh forecast for Big Bear, Brighton, Park City, Snowbasin, Steamboat, Crested Butte, Taos, Mt. Bachelor, Alyeska, Stratton.",
   "priced": "Nothing priced tonight (no resort Firing or Bottomless).",
   "epic_alert": null
  }

@@ -1,14 +1,14 @@
 [
  {
-  "updated": "2026-12-02",
-  "headline": "Nothing is Firing tonight: Brighton (64, Corduroy) leads the snowboard-friendly resorts after ~17\" Thu–Sat in the Wasatch; Mt. Baker shows ~25\" Dec 7–9 but doesn't open until Dec 18.",
+  "updated": "2026-12-03",
+  "headline": "Nothing is Firing tonight: Brighton (60, Corduroy) leads the snowboard-friendly resorts with ~11\" Thu–Sat in the Wasatch; Stevens Pass shows ~30\" Dec 8–10 but doesn't open until Dec 11.",
   "top_resort": "Brighton",
   "level": "Corduroy",
-  "score": 64,
-  "storm": "Thu Dec 3 – Sat Dec 5 Wasatch: OnTheSnow 14–21\" (Snowbasin, Snowbird, Brighton), snow-forecast only ~10\"; Thu Dec 3 Sierra 6–10\" (Sugar Bowl, Kirkwood, Mammoth); Mon–Wed Dec 7–9 Cascades 13–25\" (Baker, Stevens, Crystal not open yet).",
+  "score": 60,
+  "storm": "Thu Dec 3 – Sat Dec 5 Wasatch 10–13\" (Snowbasin, Solitude, Brighton, Snowbird); Thu Dec 3 Sierra 8–11\" (Sugar Bowl, Palisades, Kirkwood, Northstar); Tue–Thu Dec 8–10 Cascades ~30\" at Stevens Pass (closed until Dec 11).",
   "window": "Not priced today",
-  "confidence": "Medium: fresh OnTheSnow forecasts (Dec 2) and Dec 2 ski reports for all snowboard resorts; snow-forecast.com runs about half of OnTheSnow's Wasatch totals; no snow-forecast page found for Brighton or Snowbasin.",
+  "confidence": "Low–Medium: most OnTheSnow forecast pages were stale tonight, so totals mostly come from snow-forecast.com; no fresh forecast for Keystone, Steamboat, Crested Butte or Mt. Bachelor; several ski reports unconfirmed.",
   "priced": "Nothing priced tonight (no resort Firing or Bottomless).",
-  "epic_alert": "Mt. Baker 21/100 Bail · 25.5\" Mon–Wed Dec 7–9 (opens Dec 18)"
+  "epic_alert": "Stevens Pass 49/100 Bail · 30\" Tue–Thu Dec 8–10 (opens Dec 11)"
  }
 ]

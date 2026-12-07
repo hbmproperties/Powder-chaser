@@ -1,14 +1,14 @@
 [
  {
-  "updated": "2026-12-03",
-  "headline": "Nothing is Firing tonight: Brighton (60, Corduroy) leads the snowboard-friendly resorts with ~11\" Thu–Sat in the Wasatch; Stevens Pass shows ~30\" Dec 8–10 but doesn't open until Dec 11.",
-  "top_resort": "Brighton",
+  "updated": "2026-12-06",
+  "headline": "Nothing is Firing tonight: Grand Targhee (65, Corduroy) leads with ~19.6\" Wed–Fri Dec 9–11 on OnTheSnow (snow-forecast.com says far less), while the Cascades get pounded Mon–Fri but Mt. Baker and Stevens Pass aren't open yet.",
+  "top_resort": "Grand Targhee",
   "level": "Corduroy",
-  "score": 60,
-  "storm": "Thu Dec 3 – Sat Dec 5 Wasatch 10–13\" (Snowbasin, Solitude, Brighton, Snowbird); Thu Dec 3 Sierra 8–11\" (Sugar Bowl, Palisades, Kirkwood, Northstar); Tue–Thu Dec 8–10 Cascades ~30\" at Stevens Pass (closed until Dec 11).",
+  "score": 65,
+  "storm": "Mon–Fri Dec 7–11 Cascades: Mt. Baker ~37\" over 8 days (26\" Tue–Thu), Stevens Pass ~33\" (22\" Tue–Thu), Crystal ~21\" (OTS; snow-forecast.com even bigger with some rain/high freezing levels). Wed–Fri Dec 9–11 Tetons: Grand Targhee ~20\" on OTS vs ~9\" on snow-forecast.com. Sat–Sun Dec 12–13 Colorado: Aspen ~18\", Beaver Creek ~15\" (one source).",
   "window": "Not priced today",
-  "confidence": "Low–Medium: most OnTheSnow forecast pages were stale tonight, so totals mostly come from snow-forecast.com; no fresh forecast for Keystone, Steamboat, Crested Butte or Mt. Bachelor; several ski reports unconfirmed.",
+  "confidence": "Medium: fresh OnTheSnow forecasts (Dec 6 evening) for all 41 non-skiers-only resorts and same-day reports for 21 full checks; second sources disagree sharply on Targhee and the Cascades.",
   "priced": "Nothing priced tonight (no resort Firing or Bottomless).",
-  "epic_alert": "Stevens Pass 49/100 Bail · 30\" Tue–Thu Dec 8–10 (opens Dec 11)"
+  "epic_alert": "Mt. Baker 33/100 Bail · 26\" Tue–Thu Dec 8–10 (opens Dec 18)"
  }
 ]

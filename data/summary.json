@@ -1,14 +1,14 @@
 [
  {
-  "updated": "2026-12-06",
-  "headline": "Nothing is Firing tonight: Grand Targhee (65, Corduroy) leads with ~19.6\" Wed–Fri Dec 9–11 on OnTheSnow (snow-forecast.com says far less), while the Cascades get pounded Mon–Fri but Mt. Baker and Stevens Pass aren't open yet.",
-  "top_resort": "Grand Targhee",
-  "level": "Corduroy",
-  "score": 65,
-  "storm": "Mon–Fri Dec 7–11 Cascades: Mt. Baker ~37\" over 8 days (26\" Tue–Thu), Stevens Pass ~33\" (22\" Tue–Thu), Crystal ~21\" (OTS; snow-forecast.com even bigger with some rain/high freezing levels). Wed–Fri Dec 9–11 Tetons: Grand Targhee ~20\" on OTS vs ~9\" on snow-forecast.com. Sat–Sun Dec 12–13 Colorado: Aspen ~18\", Beaver Creek ~15\" (one source).",
-  "window": "Not priced today",
-  "confidence": "Medium: fresh OnTheSnow forecasts (Dec 6 evening) for all 41 non-skiers-only resorts and same-day reports for 21 full checks; second sources disagree sharply on Targhee and the Cascades.",
-  "priced": "Nothing priced tonight (no resort Firing or Bottomless).",
-  "epic_alert": "Mt. Baker 33/100 Bail · 26\" Tue–Thu Dec 8–10 (opens Dec 18)"
+  "updated": "2026-12-21",
+  "headline": "Five resorts are Firing: Kirkwood (86) leads, fully open on a 40–48\" base ahead of a 34\" Christmas storm; Mt. Baker (82), Palisades Tahoe (81), Sugar Bowl (81, 51\" Dec 25–27) and Stevens Pass (77, closed today) follow.",
+  "top_resort": "Kirkwood",
+  "level": "Firing",
+  "score": 86,
+  "storm": "Cascades: Wed–Sun Dec 23–27 (Baker 35\" on OnTheSnow, ~18\" on snow-forecast.com; Stevens 28\"; Crystal 21\"). Tahoe: cold Christmas storm Fri–Sun Dec 25–27 (Sugar Bowl 51\", Kirkwood and Palisades 34\", Northstar 30\"). Mammoth only ~6\" Dec 25–26. Alyeska ~37\" Tue–Thu (one source). Northeast: rain and high wind Thu Dec 24, then 10–25\" possible Mon Dec 28 (day 8, one source).",
+  "window": "Kirkwood and Sugar Bowl: Sun Dec 27 – Wed Dec 30; Mt. Baker: Fri Dec 25 – Mon Dec 28",
+  "confidence": "Medium for the Cascades (two sources agree on a storm, totals differ); medium for Tahoe (one full-range source, snow-forecast.com and news agree on a big cold storm); low for Alaska and the Northeast day-8 snow.",
+  "priced": "Kirkwood, Mt. Baker and Sugar Bowl from LA, NYC, Miami and Atlanta (Palisades Tahoe ties Sugar Bowl at 81 but was not priced)",
+  "epic_alert": "Sugar Bowl 81/100 Firing · 51\" Fri–Sun Dec 25–27"
  }
 ]

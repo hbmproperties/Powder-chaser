@@ -49,6 +49,45 @@ a{color:#7cc4ff}
 .pw-lede{font-size:var(--cds-font-size-heading);line-height:1.35;margin-top:6px!important;text-wrap:balance}
 .pw-muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
 [hidden]{display:none !important}
+.pw-sect{display:grid;gap:var(--cds-gap-sm)}
+.pw-upd{margin-top:6px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.pw-upd .pw-refresh{margin:0;padding:2px 10px}
+.pw-more summary{list-style:none}
+.pw-more summary::-webkit-details-marker,.pw-row summary::-webkit-details-marker{display:none}
+.pw-more>summary::after{content:"›";margin-left:auto;padding-left:10px;color:var(--color-fg-muted);font-size:20px;transition:transform .15s}
+.pw-more[open]>summary::after{transform:rotate(90deg)}
+details.pw-card:not([open]){gap:0;padding-top:4px;padding-bottom:4px}
+.pw-tripbar{padding:6px var(--cds-pad-lg)}
+.pw-tripbar summary{gap:10px}
+.pw-tripbar summary>span:first-child{display:grid;min-width:0}
+.pw-tripbar #trip-sum{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pw-edit{margin-left:auto;color:#7cc4ff;font-size:var(--cds-font-size-caption)}
+.pw-tripbar>summary::after{display:none}
+.pw-tripbar[open] .pw-edit{visibility:hidden}
+.pw-tripbar[open]{padding-bottom:var(--cds-pad-lg)}
+.pw-rows-list{display:grid;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel);overflow:hidden}
+.pw-rows-list:empty{display:none}
+.pw-row+.pw-row{border-top:1px solid var(--color-border-line)}
+.pw-row>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:8px 4px 8px 12px;min-height:56px;cursor:pointer}
+.pw-row[open]>summary{background:color-mix(in srgb,var(--color-fg) 4%,transparent)}
+.pw-row.big>summary{box-shadow:inset 3px 0 0 var(--color-ok)}
+.pw-row .pw-badge{width:32px;height:32px;border-radius:8px;font-size:10px;padding-top:4px}
+.pw-rank{width:18px;flex:none;text-align:right;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.pw-rmid{flex:1;min-width:0;display:grid}
+.pw-rname{font-weight:var(--cds-font-weight-medium);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pw-rstat{color:var(--color-fg-muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pw-rright{display:grid;justify-items:end;flex:none}
+.pw-rright .pw-score{font-size:24px}
+.pw-rtier{font-size:11px;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted)}
+.pw-rtier.t-bottomless{color:#7cc4ff}.pw-rtier.t-firing{color:var(--color-ok)}.pw-rtier.t-corduroy{color:var(--color-warn)}
+.pw-rowbody{display:grid;gap:var(--cds-gap-md);padding:4px var(--cds-pad-md) var(--cds-pad-md)}
+.pw-rowbody .pw-chips{margin-top:0}
+.pw-star{flex:none;width:40px;height:40px;border:0;background:none;color:var(--color-fg-muted);font-size:22px;line-height:1;cursor:pointer;touch-action:manipulation;border-radius:50%}
+.pw-star.on{color:#ffd166}
+.pw-topr{display:flex;align-items:flex-start;gap:2px}
+.pw-showall{min-height:44px;border-radius:12px;border:1px solid var(--color-border-line);background:none;color:#7cc4ff;font:inherit;font-weight:var(--cds-font-weight-medium);cursor:pointer}
+.pw-bigcard{gap:var(--cds-gap-sm)}
+.pw-bigcard .pw-trip{padding-top:var(--cds-pad-md)}
 .pw-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:grid;gap:var(--cds-gap-md);align-content:start}
 .pw-top{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--cds-gap-md)}
 .pw-name{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.1}
@@ -168,41 +207,45 @@ a{color:#7cc4ff}
   <header>
     <h1>Powder Chaser</h1>
     <p class="pw-lede"><span id="lede" class="dash-skeleton">Loading today's snow…</span></p>
-    <p class="pw-muted" style="margin-top:6px">Every major US resort, scored for snowboarding every evening around 8 PM Pacific. Last updated <span id="updated">—</span>.</p>
-    <button class="pw-refresh" type="button" onclick="pcReload()">Refresh</button>
+    <p class="pw-muted pw-upd">Scored every evening around 8 PM Pacific · updated <span id="updated">—</span> <button class="pw-refresh" type="button" onclick="pcReload()">Refresh</button></p>
   </header>
 
   <p id="epic" class="pw-epic" hidden></p>
 
-  <section class="pw-card" aria-labelledby="trip-h">
-    <h2 id="trip-h">Your trip</h2>
+  <details class="pw-card pw-more pw-tripbar" data-k="trip">
+    <summary><span><b>Your trip</b><span id="trip-sum" class="pw-muted"></span></span><span class="pw-edit">Edit</span></summary>
     <div id="controls" class="pw-controls"></div>
+  </details>
+
+  <section aria-labelledby="fav-h" class="pw-sect">
+    <h2 id="fav-h">★ Your mountains</h2>
+    <p id="fav-none" class="pw-muted">Tap ☆ next to any resort to pin it here.</p>
+    <div id="favlist" class="pw-rows-list"></div>
   </section>
 
-  <section id="best" aria-labelledby="best-h" style="display:grid;gap:var(--cds-gap-md)">
+  <section id="best" aria-labelledby="best-h" class="pw-sect">
     <div>
       <h2 id="best-h">Best bets</h2>
-      <p class="pw-muted">Resorts rated Firing or Bottomless (75+), with trip prices.</p>
+      <p class="pw-muted">Rated Firing or Bottomless (75+), with trip prices.</p>
     </div>
     <p id="best-none" class="pw-muted pw-card" hidden>Nothing is Firing yet. The best options are at the top of the list below.</p>
     <div id="bigcards" class="pw-list"></div>
   </section>
 
-  <section aria-labelledby="resorts-h" style="display:grid;gap:var(--cds-gap-md)">
+  <section aria-labelledby="resorts-h" class="pw-sect">
     <div>
       <h2 id="resorts-h">All resorts, ranked</h2>
       <p id="filters-line" class="pw-muted">—</p>
     </div>
-    <div id="cards" class="pw-list" style="min-height:300px"></div>
+    <div id="cards" class="pw-rows-list"></div>
+    <button id="show-all" class="pw-showall" type="button" hidden></button>
   </section>
 
-  <section class="pw-card" aria-labelledby="fc-h">
-    <div>
-      <h2 id="fc-h">Snow forecast</h2>
-      <p class="pw-muted">Inches per day at mid-mountain, next 8 days. A dash means no forecast yet.</p>
-    </div>
+  <details class="pw-card pw-more" data-k="heat">
+    <summary>Snow forecast, every resort (8 days)</summary>
+    <p class="pw-muted">Inches per day at mid-mountain. A dash means no forecast yet.</p>
     <div id="heat" class="pw-heat" role="img" aria-label="Daily snowfall forecast by resort"></div>
-  </section>
+  </details>
 
   <details class="pw-card pw-more">
     <summary>Tune the score (+ / −)</summary>
@@ -210,18 +253,18 @@ a{color:#7cc4ff}
     <div id="weights" class="pw-controls"></div>
   </details>
 
-  <section class="pw-card" aria-labelledby="alert-h">
-    <h2 id="alert-h">Epic dump alerts</h2>
+  <details class="pw-card pw-more">
+    <summary>Epic dump alerts on your phone</summary>
     <p class="pw-muted">Get a phone notification when any resort hits Bottomless (90+) or 24" or more is forecast in 72 hours.</p>
     <ol class="pw-muted" style="margin:0;padding-left:1.2em;display:grid;gap:4px">
       <li>Install the free <b>ntfy</b> app (App Store or Google Play) and allow notifications.</li>
       <li>Tap the button below and choose to open it in ntfy (or tap + in ntfy and add topic <b>powder-chaser-epic-hbm7q2</b>).</li>
     </ol>
     <a id="alert-link" class="pw-alert-btn" href="#" target="_blank" rel="noopener">❄ Subscribe to epic dump alerts</a>
-  </section>
+  </details>
 
-  <section class="pw-card pw-defs" aria-labelledby="defs-h">
-    <h2 id="defs-h">What the ratings mean</h2>
+  <details class="pw-card pw-more pw-defs">
+    <summary>What the ratings and terms mean</summary>
     <div class="pw-tierkey">
       <div><span class="pw-chip t-bottomless">Bottomless</span><span><b>90+</b> Deep, light powder on a solid base with most of the mountain open. You sink in and never touch the bottom. Drop everything.</span></div>
       <div><span class="pw-chip t-firing">Firing</span><span><b>75–89</b> Fresh snow, a good base and lots of terrain open. Worth getting on a plane.</span></div>
@@ -249,7 +292,7 @@ a{color:#7cc4ff}
       <div><dt>Held at a tier</dt><dd>A resort can't rate Firing or higher with under 12" of new snow coming, a thin base with little open, or bad roads on arrival. A closed resort stays at Bail.</dd></div>
       <div><dt>Trip prices</dt><dd>Checked each evening for resorts rated Firing or better at the default weights, from Los Angeles, New York, Miami and Atlanta. Flights and lift tickets are per person; hotels are per room for the whole stay, before tax.</dd></div>
     </dl>
-  </section>
+  </details>
 </div>
 <script src="app.js"></script>
 </body>

@@ -29,6 +29,7 @@
     pass: store.get('pass', 'All'),
     skiOnly: store.get('skiOnly', false),
     weights: Object.assign(defaults(), store.get('weights', {})),
+    showAll: false,
   };
   if (!ORIGINS[S.origin]) S.origin = 'LA';
   if (!PASSES.includes(S.pass)) S.pass = 'All';
@@ -223,7 +224,7 @@
     return { total: [f, ho, l].reduce((a, t) => a + (t ? Number(t.price) * mult(t) : 0), 0), parts: [f, ho, l].filter(Boolean) };
   };
   const partyText = () => S.people + (S.people === 1 ? ' traveler' : ' travelers') + ' · ' + S.rooms + (S.rooms === 1 ? ' room' : ' rooms');
-  const tripBlock = (r, full) => {
+  const tripBlock = (r, full, key) => {
     const rows = tripRows(r);
     const box = h('div', 'pw-trip');
     const head = h('div', 'pw-total');
@@ -238,8 +239,8 @@
     left.append(h('p', 'pw-muted', partyText() + ' · before tax'));
     head.append(left, h('span', 'pw-big sm', money(tt.total)));
     box.append(head);
-    const holder = full ? box : h('details', 'pw-more');
-    if (!full) { holder.append(h('summary', null, 'Flights, hotels and lift tickets')); box.append(holder); }
+    let holder = box;
+    if (!full) { const [d, s] = det('trip-' + key, 'pw-more'); s.textContent = 'Flights, hotels and lift tickets'; holder = d; box.append(d); }
     const list = (title, re) => {
       const items = rows.filter((t) => re.test(t.item));
       if (!items.length) return;
@@ -273,30 +274,85 @@
     if (big) b.append(h('span', 'pw-muted', ' /100'));
     return b;
   };
-  const card = (r, big) => {
-    const c = h('article', 'pw-card' + (big ? ' pw-bigcard' : ''), null, { id: (big ? 'best-' : 'r-') + slug(r.resort) });
+  // A <details> that remembers being open across re-renders, and builds its body only when first opened.
+  const det = (key, cls, build) => {
+    const d = h('details', cls, null, { 'data-k': key });
+    const s = h('summary');
+    d.append(s);
+    if (build) { let done = false; d.addEventListener('toggle', () => { if (d.open && !done) { done = true; d.append(build()); } }); }
+    return [d, s];
+  };
+  const heldNote = (r) => (r.cap && r.cap_reason && TIERS.indexOf(tierOf({ ...r, cap: null })) > TIERS.indexOf(r.cap)) ? h('p', 'pw-heads', 'Held at ' + r.cap + ': ' + r.cap_reason) : null;
+  const headsUp = (r) => { if (!r.access_note) return null; const p = h('p', 'pw-heads'); p.append(h('b', null, 'Heads up: '), r.access_note); return p; };
+  const mountainMore = (r) => {
+    const w = h('div', 'pw-report');
+    w.append(spectrum(r), routeLine(r));
+    if (r.report) w.append(h('p', 'pw-route', 'Snow report: ' + r.report));
+    w.append(detailsKv(r), breakdown(r));
+    return w;
+  };
+
+  // ---------- favorites ----------
+  const favs = new Set(store.get('favs', []));
+  const star = (r) => {
+    const on = favs.has(r.resort);
+    const b = h('button', 'pw-star' + (on ? ' on' : ''), on ? '★' : '☆', { type: 'button', 'aria-pressed': String(on), 'aria-label': (on ? 'Unpin ' : 'Pin ') + r.resort });
+    b.onclick = (e) => {
+      e.preventDefault(); e.stopPropagation();
+      if (favs.has(r.resort)) favs.delete(r.resort); else favs.add(r.resort);
+      store.set('favs', [...favs]);
+      render();
+    };
+    return b;
+  };
+
+  // ---------- cards ----------
+  // Best bet: the headline numbers and trip total up front, everything else one tap away.
+  const bigCard = (r) => {
+    const k = slug(r.resort);
+    const c = h('article', 'pw-card pw-bigcard', null, { id: 'best-' + k });
     const top = h('div', 'pw-top');
-    const left = h('div'); left.append(nameRow(r, big), chips(r));
-    top.append(left, scoreBox(r, big));
-    c.append(top, spectrum(r), routeLine(r));
-    if (r.report) c.append(h('p', 'pw-route', 'Snow report: ' + r.report));
-    if (!scored(r)) { c.append(h('p', 'pw-muted', 'Conditions come in with the evening run (about 8 PM Pacific).')); return c; }
-    if (r.cap && r.cap_reason && TIERS.indexOf(tierOf({ ...r, cap: null })) > TIERS.indexOf(r.cap)) c.append(h('p', 'pw-heads', 'Held at ' + r.cap + ': ' + r.cap_reason));
-    if (big && r.access_note) { const p = h('p', 'pw-heads'); p.append(h('b', null, 'Heads up: '), r.access_note); c.append(p); }
+    const left = h('div'); left.append(nameRow(r, true), chips(r));
+    const right = h('div', 'pw-topr'); right.append(star(r), scoreBox(r, true));
+    top.append(left, right);
+    c.append(top);
+    [heldNote(r), headsUp(r)].forEach((n) => n && c.append(n));
     if (r.note) c.append(h('p', 'pw-line', r.note));
-    c.append(report(r));
-    if (big || tripRows(r).length) c.append(tripBlock(r, big));
-    const more = h('details', 'pw-more');
-    more.append(h('summary', null, big ? 'Mountain details' : 'More'), detailsKv(r), breakdown(r));
-    c.append(more);
+    const g = h('div', 'pw-tiles'); g.style.gridTemplateColumns = 'repeat(3,minmax(0,1fr))';
+    g.append(tile(val(r, 'snow72_in', inch), 'Best 72 hr', r.peak_day), tile(val(r, 'base_in', inch), 'Base'), tile(val(r, 'open_pct', pct), 'Open'));
+    c.append(g, tripBlock(r, false, 'big-' + k));
+    const [cd, cs] = det('big-cond-' + k, 'pw-more', () => report(r)); cs.textContent = 'Snow forecast, terrain & depths';
+    const [md, ms] = det('big-more-' + k, 'pw-more', () => mountainMore(r)); ms.textContent = 'Mountain details';
+    c.append(cd, md);
     return c;
   };
-  const ghost = (r) => {
-    const g = h('article', 'pw-card pw-ghost', null, { id: 'r-' + slug(r.resort) });
-    const a = h('a', 'pw-ghost-link', null, { href: '#best-' + slug(r.resort) });
-    a.append(nameRow(r, false), h('span', 'pw-muted', 'Moved up to Best bets ↑'));
-    g.append(a);
-    return g;
+  const statLine = (r) => [r.region, r.snow72_in != null ? inch(r.snow72_in) + ' new' : null, r.base_in != null ? inch(r.base_in) + ' base' : null, r.open_pct != null ? pct(r.open_pct) + ' open' : null].filter(Boolean).join(' · ');
+  // One line per resort; tap to open the full report.
+  const row = (r, rank, where) => {
+    const k = slug(r.resort);
+    const body = () => {
+      const b = h('div', 'pw-rowbody');
+      b.append(chips(r));
+      if (!scored(r)) { b.append(h('p', 'pw-muted', 'Conditions come in with the evening run (about 8 PM Pacific).'), mountainMore(r)); return b; }
+      [heldNote(r), isBig(r) ? headsUp(r) : null].forEach((n) => n && b.append(n));
+      if (r.note) b.append(h('p', 'pw-line', r.note));
+      b.append(report(r));
+      if (tripRows(r).length) b.append(tripBlock(r, false, where + '-' + k));
+      const [md, ms] = det(where + '-more-' + k, 'pw-more', () => mountainMore(r)); ms.textContent = 'Mountain details';
+      b.append(md);
+      return b;
+    };
+    const [d, s] = det(where + '-' + k, 'pw-row' + (isBig(r) ? ' big' : ''), body);
+    d.id = where + '-' + k;
+    if (rank) s.append(h('span', 'pw-rank', String(rank)));
+    s.append(badge(r.resort, false));
+    const mid = h('div', 'pw-rmid');
+    mid.append(h('span', 'pw-rname', r.resort), h('span', 'pw-rstat', statLine(r)));
+    const sc = scoreOf(r), t = tierOf(r);
+    const right = h('div', 'pw-rright');
+    right.append(h('span', 'pw-score', sc == null ? '—' : String(sc)), h('span', 'pw-rtier t-' + (t ? t.toLowerCase() : 'none'), t || '—'));
+    s.append(mid, right, star(r));
+    return d;
   };
 
   // ---------- controls ----------
@@ -386,15 +442,28 @@
     if (epic) eb.textContent = '❄ Epic dump: ' + epic;
     if (!D.resorts) return;
 
+    const open = new Set([...document.querySelectorAll('details[data-k][open]')].map((d) => d.dataset.k));
     const list = ranked();
     const big = list.filter(isBig);
     $('#best-none').hidden = big.length > 0;
-    $('#bigcards').replaceChildren(...big.map((r) => card(r, true)));
-    const filt = [S.pass !== 'All' ? S.pass + ' only' : null, S.skiOnly ? 'incl. skiers-only' : 'snowboard-friendly', 'from ' + ORIGINS[S.origin], partyText()].filter(Boolean).join(' · ');
-    $('#filters-line').textContent = list.length + ' resorts · ' + filt;
-    $('#cards').replaceChildren(...list.map((r) => (isBig(r) ? ghost(r) : card(r, false))));
+    $('#bigcards').replaceChildren(...big.map(bigCard));
+    // Favorites ignore the pass and skiers-only filters: you picked them.
+    const fav = (D.resorts || []).filter((r) => favs.has(r.resort)).sort((a, b) => (scoreOf(b) ?? -1) - (scoreOf(a) ?? -1));
+    $('#favlist').replaceChildren(...fav.map((r) => row(r, 0, 'fav')));
+    $('#fav-none').hidden = fav.length > 0;
+    $('#trip-sum').textContent = [ORIGINS[S.origin], partyText(), S.pass === 'All' ? 'all passes' : S.pass].join(' · ');
+    const filt = [S.pass !== 'All' ? S.pass + ' only' : null, S.skiOnly ? 'incl. skiers-only' : 'snowboard-friendly'].filter(Boolean).join(' · ');
+    $('#filters-line').textContent = list.length + ' resorts · ' + filt + ' · tap a resort for its report';
+    const shown = S.showAll ? list : list.slice(0, TOP_N);
+    $('#cards').replaceChildren(...shown.map((r, i) => row(r, i + 1, 'r')));
+    const more = $('#show-all');
+    more.hidden = list.length <= TOP_N;
+    more.textContent = S.showAll ? 'Show top ' + TOP_N + ' only' : 'Show all ' + list.length + ' resorts';
     heat(list);
+    document.querySelectorAll('details[data-k]').forEach((d) => { if (open.has(d.dataset.k)) d.open = true; });
   };
+  const TOP_N = 12;
+  $('#show-all').onclick = () => { S.showAll = !S.showAll; render(); };
   const heat = (list) => {
     const el = $('#heat');
     const names = list.map((r) => r.resort).filter((n) => D.forecast.some((d) => d.resort === n));

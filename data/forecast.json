@@ -1,90 +1,5 @@
 [
  {
-  "resort": "Mt. Baker",
-  "day": "2026-12-21",
-  "inches": 4
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-23",
-  "inches": 7
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-24",
-  "inches": 21
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-25",
-  "inches": 7
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-26",
-  "inches": 7
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-27",
-  "inches": 9
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-21",
-  "inches": 5
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-24",
-  "inches": 1
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-25",
-  "inches": 18
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-26",
-  "inches": 29
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-27",
-  "inches": 4
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-28",
-  "inches": 4
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-21",
-  "inches": 6
- },
- {
   "resort": "Kirkwood",
   "day": "2026-12-22",
   "inches": 0
@@ -96,1627 +11,627 @@
  },
  {
   "resort": "Kirkwood",
-  "day": "2026-12-24",
-  "inches": 0.3
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-25",
-  "inches": 15
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-26",
-  "inches": 17
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-27",
-  "inches": 2
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-28",
-  "inches": 4
- },
- {
-  "resort": "Stevens Pass",
-  "day": "2026-12-21",
-  "inches": 6
- },
- {
-  "resort": "Stevens Pass",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Stevens Pass",
-  "day": "2026-12-23",
-  "inches": 3
- },
- {
-  "resort": "Stevens Pass",
-  "day": "2026-12-24",
-  "inches": 18
- },
- {
-  "resort": "Stevens Pass",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Stevens Pass",
-  "day": "2026-12-26",
-  "inches": 8
- },
- {
-  "resort": "Stevens Pass",
-  "day": "2026-12-27",
-  "inches": 3
- },
- {
-  "resort": "Stevens Pass",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-21",
-  "inches": 3
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-24",
-  "inches": 0.3
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-25",
-  "inches": 11
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-26",
-  "inches": 17
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-27",
-  "inches": 2
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-28",
-  "inches": 2
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-21",
-  "inches": 5
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-23",
-  "inches": 2
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-24",
-  "inches": 12
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-25",
-  "inches": 3
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-26",
-  "inches": 6
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-27",
-  "inches": 5
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Grand Targhee",
-  "day": "2026-12-21",
-  "inches": 6
- },
- {
-  "resort": "Grand Targhee",
-  "day": "2026-12-22",
-  "inches": 5
- },
- {
-  "resort": "Grand Targhee",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Grand Targhee",
   "day": "2026-12-24",
   "inches": 0.4
  },
  {
-  "resort": "Grand Targhee",
+  "resort": "Kirkwood",
   "day": "2026-12-25",
-  "inches": 13
+  "inches": 16
  },
  {
-  "resort": "Grand Targhee",
+  "resort": "Kirkwood",
   "day": "2026-12-26",
-  "inches": 2
- },
- {
-  "resort": "Grand Targhee",
-  "day": "2026-12-27",
-  "inches": 3
- },
- {
-  "resort": "Grand Targhee",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-21",
-  "inches": 4
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-24",
-  "inches": 0.6
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-25",
-  "inches": 13
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-26",
-  "inches": 18
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-27",
-  "inches": 3
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-28",
-  "inches": 3
- },
- {
-  "resort": "Snowbird",
-  "day": "2026-12-21",
-  "inches": 9
- },
- {
-  "resort": "Snowbird",
-  "day": "2026-12-22",
-  "inches": 6
- },
- {
-  "resort": "Snowbird",
-  "day": "2026-12-23",
-  "inches": 0.4
- },
- {
-  "resort": "Snowbird",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Snowbird",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Snowbird",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Snowbird",
-  "day": "2026-12-27",
-  "inches": 0.5
- },
- {
-  "resort": "Snowbird",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Alta",
-  "day": "2026-12-21",
-  "inches": 9
- },
- {
-  "resort": "Alta",
-  "day": "2026-12-22",
-  "inches": 6
- },
- {
-  "resort": "Alta",
-  "day": "2026-12-23",
-  "inches": 0.4
- },
- {
-  "resort": "Alta",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Alta",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Alta",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Alta",
-  "day": "2026-12-27",
-  "inches": 0.5
- },
- {
-  "resort": "Alta",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Brighton",
-  "day": "2026-12-21",
-  "inches": 8
- },
- {
-  "resort": "Brighton",
-  "day": "2026-12-22",
-  "inches": 6
- },
- {
-  "resort": "Brighton",
-  "day": "2026-12-23",
-  "inches": 0.3
- },
- {
-  "resort": "Brighton",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Brighton",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Brighton",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Brighton",
-  "day": "2026-12-27",
-  "inches": 0.5
- },
- {
-  "resort": "Brighton",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-21",
-  "inches": 11
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-25",
-  "inches": 4
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-26",
-  "inches": 2
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-27",
-  "inches": 0.5
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-28",
-  "inches": 4
- },
- {
-  "resort": "Solitude",
-  "day": "2026-12-21",
-  "inches": 7
- },
- {
-  "resort": "Solitude",
-  "day": "2026-12-22",
-  "inches": 5
- },
- {
-  "resort": "Solitude",
-  "day": "2026-12-23",
-  "inches": 0.3
- },
- {
-  "resort": "Solitude",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Solitude",
-  "day": "2026-12-25",
-  "inches": 1
- },
- {
-  "resort": "Solitude",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Solitude",
-  "day": "2026-12-27",
-  "inches": 0.5
- },
- {
-  "resort": "Solitude",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Aspen Snowmass",
-  "day": "2026-12-21",
-  "inches": 3
- },
- {
-  "resort": "Aspen Snowmass",
-  "day": "2026-12-22",
-  "inches": 9
- },
- {
-  "resort": "Aspen Snowmass",
-  "day": "2026-12-23",
-  "inches": 1
- },
- {
-  "resort": "Aspen Snowmass",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Aspen Snowmass",
-  "day": "2026-12-25",
-  "inches": 0
- },
- {
-  "resort": "Aspen Snowmass",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Aspen Snowmass",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Aspen Snowmass",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Snowbasin",
-  "day": "2026-12-21",
-  "inches": 7
- },
- {
-  "resort": "Snowbasin",
-  "day": "2026-12-22",
-  "inches": 3
- },
- {
-  "resort": "Snowbasin",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Snowbasin",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Snowbasin",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Snowbasin",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Snowbasin",
-  "day": "2026-12-27",
-  "inches": 0.2
- },
- {
-  "resort": "Snowbasin",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Jackson Hole",
-  "day": "2026-12-21",
-  "inches": 3
- },
- {
-  "resort": "Jackson Hole",
-  "day": "2026-12-22",
-  "inches": 1
- },
- {
-  "resort": "Jackson Hole",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Jackson Hole",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Jackson Hole",
-  "day": "2026-12-25",
-  "inches": 7
- },
- {
-  "resort": "Jackson Hole",
-  "day": "2026-12-26",
-  "inches": 0.9
- },
- {
-  "resort": "Jackson Hole",
-  "day": "2026-12-27",
-  "inches": 3
- },
- {
-  "resort": "Jackson Hole",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Mt. Bachelor",
-  "day": "2026-12-21",
-  "inches": 23
- },
- {
-  "resort": "Mt. Bachelor",
-  "day": "2026-12-22",
-  "inches": 5
- },
- {
-  "resort": "Mt. Bachelor",
-  "day": "2026-12-23",
-  "inches": 0.3
- },
- {
-  "resort": "Mt. Bachelor",
-  "day": "2026-12-24",
-  "inches": 15
- },
- {
-  "resort": "Mt. Bachelor",
-  "day": "2026-12-25",
-  "inches": 0.5
- },
- {
-  "resort": "Mt. Bachelor",
-  "day": "2026-12-26",
-  "inches": 7
- },
- {
-  "resort": "Mt. Bachelor",
-  "day": "2026-12-27",
-  "inches": 2
- },
- {
-  "resort": "Mt. Bachelor",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Big Sky",
-  "day": "2026-12-21",
-  "inches": 1
- },
- {
-  "resort": "Big Sky",
-  "day": "2026-12-22",
-  "inches": 2
- },
- {
-  "resort": "Big Sky",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Big Sky",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Big Sky",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Big Sky",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Big Sky",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Big Sky",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Telluride",
-  "day": "2026-12-21",
-  "inches": 2
- },
- {
-  "resort": "Telluride",
-  "day": "2026-12-22",
-  "inches": 9
- },
- {
-  "resort": "Telluride",
-  "day": "2026-12-23",
-  "inches": 2
- },
- {
-  "resort": "Telluride",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Telluride",
-  "day": "2026-12-25",
-  "inches": 0
- },
- {
-  "resort": "Telluride",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Telluride",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Telluride",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Alyeska",
-  "day": "2026-12-21",
-  "inches": 2
- },
- {
-  "resort": "Alyeska",
-  "day": "2026-12-22",
-  "inches": 19
- },
- {
-  "resort": "Alyeska",
-  "day": "2026-12-23",
-  "inches": 14
- },
- {
-  "resort": "Alyeska",
-  "day": "2026-12-24",
-  "inches": 4
- },
- {
-  "resort": "Alyeska",
-  "day": "2026-12-25",
-  "inches": 3
- },
- {
-  "resort": "Alyeska",
-  "day": "2026-12-26",
-  "inches": 1
- },
- {
-  "resort": "Alyeska",
-  "day": "2026-12-27",
-  "inches": 0.2
- },
- {
-  "resort": "Alyeska",
-  "day": "2026-12-28",
-  "inches": 0.8
- },
- {
-  "resort": "Vail",
-  "day": "2026-12-21",
-  "inches": 0.4
- },
- {
-  "resort": "Vail",
-  "day": "2026-12-22",
-  "inches": 7
- },
- {
-  "resort": "Vail",
-  "day": "2026-12-23",
-  "inches": 2
- },
- {
-  "resort": "Vail",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Vail",
-  "day": "2026-12-25",
-  "inches": 0
- },
- {
-  "resort": "Vail",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Vail",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Vail",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Deer Valley",
-  "day": "2026-12-21",
-  "inches": 6
- },
- {
-  "resort": "Deer Valley",
-  "day": "2026-12-22",
-  "inches": 3
- },
- {
-  "resort": "Deer Valley",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Deer Valley",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Deer Valley",
-  "day": "2026-12-25",
-  "inches": 0.8
- },
- {
-  "resort": "Deer Valley",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Deer Valley",
-  "day": "2026-12-27",
-  "inches": 0.5
- },
- {
-  "resort": "Deer Valley",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Sun Valley",
-  "day": "2026-12-21",
-  "inches": 3
- },
- {
-  "resort": "Sun Valley",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Sun Valley",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Sun Valley",
-  "day": "2026-12-24",
-  "inches": 0.9
- },
- {
-  "resort": "Sun Valley",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Sun Valley",
-  "day": "2026-12-26",
-  "inches": 0.9
- },
- {
-  "resort": "Sun Valley",
-  "day": "2026-12-27",
-  "inches": 4
- },
- {
-  "resort": "Sun Valley",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Taos",
-  "day": "2026-12-21",
-  "inches": 0
- },
- {
-  "resort": "Taos",
-  "day": "2026-12-22",
-  "inches": 11
- },
- {
-  "resort": "Taos",
-  "day": "2026-12-23",
-  "inches": 3
- },
- {
-  "resort": "Taos",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Taos",
-  "day": "2026-12-25",
-  "inches": 0
- },
- {
-  "resort": "Taos",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Taos",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Taos",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Killington",
-  "day": "2026-12-21",
-  "inches": 2
- },
- {
-  "resort": "Killington",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Killington",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Killington",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Killington",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Killington",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Killington",
-  "day": "2026-12-27",
-  "inches": 0.7
- },
- {
-  "resort": "Killington",
-  "day": "2026-12-28",
-  "inches": 12
- },
- {
-  "resort": "Copper Mountain",
-  "day": "2026-12-21",
-  "inches": 1
- },
- {
-  "resort": "Copper Mountain",
-  "day": "2026-12-22",
-  "inches": 7
- },
- {
-  "resort": "Copper Mountain",
-  "day": "2026-12-23",
-  "inches": 0.9
- },
- {
-  "resort": "Copper Mountain",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Copper Mountain",
-  "day": "2026-12-25",
-  "inches": 0
- },
- {
-  "resort": "Copper Mountain",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Copper Mountain",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Copper Mountain",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Steamboat",
-  "day": "2026-12-21",
-  "inches": 2
- },
- {
-  "resort": "Steamboat",
-  "day": "2026-12-22",
-  "inches": 2
- },
- {
-  "resort": "Steamboat",
-  "day": "2026-12-23",
-  "inches": 3
- },
- {
-  "resort": "Steamboat",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Steamboat",
-  "day": "2026-12-25",
-  "inches": 0.9
- },
- {
-  "resort": "Steamboat",
-  "day": "2026-12-26",
-  "inches": 2
- },
- {
-  "resort": "Steamboat",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Steamboat",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Crested Butte",
-  "day": "2026-12-21",
-  "inches": 4
- },
- {
-  "resort": "Crested Butte",
-  "day": "2026-12-22",
-  "inches": 4
- },
- {
-  "resort": "Crested Butte",
-  "day": "2026-12-23",
-  "inches": 0.4
- },
- {
-  "resort": "Crested Butte",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Crested Butte",
-  "day": "2026-12-25",
-  "inches": 0
- },
- {
-  "resort": "Crested Butte",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Crested Butte",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Crested Butte",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Sugarbush",
-  "day": "2026-12-21",
-  "inches": 2
- },
- {
-  "resort": "Sugarbush",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Sugarbush",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Sugarbush",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Sugarbush",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Sugarbush",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Sugarbush",
-  "day": "2026-12-27",
-  "inches": 0.1
- },
- {
-  "resort": "Sugarbush",
-  "day": "2026-12-28",
-  "inches": 21
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-21",
-  "inches": 2
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-25",
-  "inches": 6
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-26",
-  "inches": 9
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-27",
-  "inches": 0.7
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-28",
-  "inches": 1
- },
- {
-  "resort": "Park City",
-  "day": "2026-12-21",
-  "inches": 6
- },
- {
-  "resort": "Park City",
-  "day": "2026-12-22",
-  "inches": 3
- },
- {
-  "resort": "Park City",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Park City",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Park City",
-  "day": "2026-12-25",
-  "inches": 0.9
- },
- {
-  "resort": "Park City",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Park City",
-  "day": "2026-12-27",
-  "inches": 0.5
- },
- {
-  "resort": "Park City",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Keystone",
-  "day": "2026-12-21",
-  "inches": 0.3
- },
- {
-  "resort": "Keystone",
-  "day": "2026-12-22",
-  "inches": 8
- },
- {
-  "resort": "Keystone",
-  "day": "2026-12-23",
-  "inches": 0.5
- },
- {
-  "resort": "Keystone",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Keystone",
-  "day": "2026-12-25",
-  "inches": 0
- },
- {
-  "resort": "Keystone",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Keystone",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Keystone",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Beaver Creek",
-  "day": "2026-12-21",
-  "inches": 2
- },
- {
-  "resort": "Beaver Creek",
-  "day": "2026-12-22",
-  "inches": 9
- },
- {
-  "resort": "Beaver Creek",
-  "day": "2026-12-23",
-  "inches": 2
- },
- {
-  "resort": "Beaver Creek",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Beaver Creek",
-  "day": "2026-12-25",
-  "inches": 0.1
- },
- {
-  "resort": "Beaver Creek",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Beaver Creek",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Beaver Creek",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Breckenridge",
-  "day": "2026-12-21",
-  "inches": 1
- },
- {
-  "resort": "Breckenridge",
-  "day": "2026-12-22",
-  "inches": 8
- },
- {
-  "resort": "Breckenridge",
-  "day": "2026-12-23",
-  "inches": 0.9
- },
- {
-  "resort": "Breckenridge",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Breckenridge",
-  "day": "2026-12-25",
-  "inches": 0
- },
- {
-  "resort": "Breckenridge",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Breckenridge",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Breckenridge",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Winter Park",
-  "day": "2026-12-21",
-  "inches": 0.2
- },
- {
-  "resort": "Winter Park",
-  "day": "2026-12-22",
-  "inches": 8
- },
- {
-  "resort": "Winter Park",
-  "day": "2026-12-23",
-  "inches": 2
- },
- {
-  "resort": "Winter Park",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Winter Park",
-  "day": "2026-12-25",
-  "inches": 0
- },
- {
-  "resort": "Winter Park",
-  "day": "2026-12-26",
-  "inches": 0.1
- },
- {
-  "resort": "Winter Park",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Winter Park",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Sunday River",
-  "day": "2026-12-21",
-  "inches": 3
- },
- {
-  "resort": "Sunday River",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Sunday River",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Sunday River",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Sunday River",
-  "day": "2026-12-25",
-  "inches": 1
- },
- {
-  "resort": "Sunday River",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Sunday River",
-  "day": "2026-12-27",
-  "inches": 0.2
- },
- {
-  "resort": "Sunday River",
-  "day": "2026-12-28",
-  "inches": 7
- },
- {
-  "resort": "Stowe",
-  "day": "2026-12-21",
-  "inches": 5
- },
- {
-  "resort": "Stowe",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Stowe",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Stowe",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Stowe",
-  "day": "2026-12-25",
-  "inches": 3
- },
- {
-  "resort": "Stowe",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Stowe",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Stowe",
-  "day": "2026-12-28",
-  "inches": 25
- },
- {
-  "resort": "Stratton",
-  "day": "2026-12-21",
-  "inches": 3
- },
- {
-  "resort": "Stratton",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Stratton",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Stratton",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Stratton",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Stratton",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Stratton",
-  "day": "2026-12-27",
-  "inches": 2
- },
- {
-  "resort": "Stratton",
-  "day": "2026-12-28",
   "inches": 20
  },
  {
-  "resort": "Mad River Glen",
-  "day": "2026-12-21",
-  "inches": 3
+  "resort": "Kirkwood",
+  "day": "2026-12-27",
+  "inches": 0
  },
  {
-  "resort": "Mad River Glen",
+  "resort": "Kirkwood",
+  "day": "2026-12-28",
+  "inches": 0
+ },
+ {
+  "resort": "Kirkwood",
+  "day": "2026-12-29",
+  "inches": 1
+ },
+ {
+  "resort": "Mt. Baker",
   "day": "2026-12-22",
   "inches": 0
  },
  {
-  "resort": "Mad River Glen",
+  "resort": "Mt. Baker",
   "day": "2026-12-23",
-  "inches": 0
+  "inches": 10.6
  },
  {
-  "resort": "Mad River Glen",
+  "resort": "Mt. Baker",
   "day": "2026-12-24",
-  "inches": 0
+  "inches": 4.3
  },
  {
-  "resort": "Mad River Glen",
+  "resort": "Mt. Baker",
   "day": "2026-12-25",
-  "inches": 2
+  "inches": 0.8
  },
  {
-  "resort": "Mad River Glen",
+  "resort": "Mt. Baker",
   "day": "2026-12-26",
   "inches": 0
  },
  {
-  "resort": "Mad River Glen",
+  "resort": "Mt. Baker",
   "day": "2026-12-27",
-  "inches": 0.1
+  "inches": 2.0
  },
  {
-  "resort": "Mad River Glen",
-  "day": "2026-12-28",
-  "inches": 22
- },
- {
-  "resort": "Arapahoe Basin",
-  "day": "2026-12-21",
+  "resort": "Stevens Pass",
+  "day": "2026-12-22",
   "inches": 0.4
  },
  {
-  "resort": "Arapahoe Basin",
-  "day": "2026-12-22",
-  "inches": 8
+  "resort": "Stevens Pass",
+  "day": "2026-12-23",
+  "inches": 13.4
  },
  {
-  "resort": "Arapahoe Basin",
+  "resort": "Stevens Pass",
+  "day": "2026-12-24",
+  "inches": 10.6
+ },
+ {
+  "resort": "Stevens Pass",
+  "day": "2026-12-25",
+  "inches": 0.8
+ },
+ {
+  "resort": "Stevens Pass",
+  "day": "2026-12-26",
+  "inches": 0
+ },
+ {
+  "resort": "Stevens Pass",
+  "day": "2026-12-27",
+  "inches": 1.6
+ },
+ {
+  "resort": "Alyeska",
+  "day": "2026-12-22",
+  "inches": 18.5
+ },
+ {
+  "resort": "Alyeska",
+  "day": "2026-12-23",
+  "inches": 10.2
+ },
+ {
+  "resort": "Alyeska",
+  "day": "2026-12-24",
+  "inches": 2.8
+ },
+ {
+  "resort": "Alyeska",
+  "day": "2026-12-25",
+  "inches": 3.1
+ },
+ {
+  "resort": "Alyeska",
+  "day": "2026-12-26",
+  "inches": 0.4
+ },
+ {
+  "resort": "Alyeska",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-22",
+  "inches": 0
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-24",
+  "inches": 0.8
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-25",
+  "inches": 15.7
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-26",
+  "inches": 17.7
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2026-12-22",
+  "inches": 0
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2026-12-24",
+  "inches": 10.2
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2026-12-25",
+  "inches": 2.0
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2026-12-26",
+  "inches": 16.5
+ },
+ {
+  "resort": "Crystal Mountain",
+  "day": "2026-12-22",
+  "inches": 0.8
+ },
+ {
+  "resort": "Crystal Mountain",
+  "day": "2026-12-23",
+  "inches": 7.5
+ },
+ {
+  "resort": "Crystal Mountain",
+  "day": "2026-12-24",
+  "inches": 5.5
+ },
+ {
+  "resort": "Crystal Mountain",
+  "day": "2026-12-25",
+  "inches": 0
+ },
+ {
+  "resort": "Crystal Mountain",
+  "day": "2026-12-26",
+  "inches": 1.2
+ },
+ {
+  "resort": "Crystal Mountain",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Northstar",
+  "day": "2026-12-22",
+  "inches": 0
+ },
+ {
+  "resort": "Northstar",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Northstar",
+  "day": "2026-12-24",
+  "inches": 6.3
+ },
+ {
+  "resort": "Northstar",
+  "day": "2026-12-25",
+  "inches": 11.0
+ },
+ {
+  "resort": "Northstar",
+  "day": "2026-12-26",
+  "inches": 8.7
+ },
+ {
+  "resort": "Northstar",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-22",
+  "inches": 3
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-24",
+  "inches": 0
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-25",
+  "inches": 2
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-26",
+  "inches": 0.4
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-27",
+  "inches": 3
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-28",
+  "inches": 0
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-29",
+  "inches": 0
+ },
+ {
+  "resort": "Mt. Bachelor",
+  "day": "2026-12-22",
+  "inches": 0.4
+ },
+ {
+  "resort": "Mt. Bachelor",
+  "day": "2026-12-23",
+  "inches": 3.1
+ },
+ {
+  "resort": "Mt. Bachelor",
+  "day": "2026-12-24",
+  "inches": 3.1
+ },
+ {
+  "resort": "Mt. Bachelor",
+  "day": "2026-12-25",
+  "inches": 0.4
+ },
+ {
+  "resort": "Mt. Bachelor",
+  "day": "2026-12-26",
+  "inches": 3.1
+ },
+ {
+  "resort": "Mt. Bachelor",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Solitude",
+  "day": "2026-12-22",
+  "inches": 5
+ },
+ {
+  "resort": "Solitude",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Solitude",
+  "day": "2026-12-24",
+  "inches": 0
+ },
+ {
+  "resort": "Solitude",
+  "day": "2026-12-25",
+  "inches": 2
+ },
+ {
+  "resort": "Solitude",
+  "day": "2026-12-26",
+  "inches": 0.5
+ },
+ {
+  "resort": "Solitude",
+  "day": "2026-12-27",
+  "inches": 3
+ },
+ {
+  "resort": "Solitude",
+  "day": "2026-12-28",
+  "inches": 0
+ },
+ {
+  "resort": "Solitude",
+  "day": "2026-12-29",
+  "inches": 0
+ },
+ {
+  "resort": "Killington",
+  "day": "2026-12-22",
+  "inches": 0
+ },
+ {
+  "resort": "Killington",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Killington",
+  "day": "2026-12-24",
+  "inches": 0
+ },
+ {
+  "resort": "Killington",
+  "day": "2026-12-25",
+  "inches": 3
+ },
+ {
+  "resort": "Killington",
+  "day": "2026-12-26",
+  "inches": 0
+ },
+ {
+  "resort": "Killington",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Killington",
+  "day": "2026-12-28",
+  "inches": 18
+ },
+ {
+  "resort": "Killington",
+  "day": "2026-12-29",
+  "inches": 1
+ },
+ {
+  "resort": "Stowe",
+  "day": "2026-12-22",
+  "inches": 0
+ },
+ {
+  "resort": "Stowe",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Stowe",
+  "day": "2026-12-24",
+  "inches": 0
+ },
+ {
+  "resort": "Stowe",
+  "day": "2026-12-25",
+  "inches": 9
+ },
+ {
+  "resort": "Stowe",
+  "day": "2026-12-26",
+  "inches": 0
+ },
+ {
+  "resort": "Stowe",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Stowe",
+  "day": "2026-12-28",
+  "inches": 18
+ },
+ {
+  "resort": "Stowe",
+  "day": "2026-12-29",
+  "inches": 14
+ },
+ {
+  "resort": "Telluride",
+  "day": "2026-12-22",
+  "inches": 5
+ },
+ {
+  "resort": "Telluride",
   "day": "2026-12-23",
   "inches": 0.5
  },
  {
-  "resort": "Arapahoe Basin",
+  "resort": "Telluride",
   "day": "2026-12-24",
   "inches": 0
  },
  {
-  "resort": "Arapahoe Basin",
+  "resort": "Telluride",
   "day": "2026-12-25",
   "inches": 0
  },
  {
-  "resort": "Arapahoe Basin",
+  "resort": "Telluride",
   "day": "2026-12-26",
-  "inches": 0
+  "inches": 0.5
  },
  {
-  "resort": "Arapahoe Basin",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Arapahoe Basin",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Okemo",
-  "day": "2026-12-21",
-  "inches": 1
- },
- {
-  "resort": "Okemo",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Okemo",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Okemo",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Okemo",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Okemo",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Okemo",
-  "day": "2026-12-27",
-  "inches": 0.7
- },
- {
-  "resort": "Okemo",
-  "day": "2026-12-28",
-  "inches": 15
- },
- {
-  "resort": "Loon Mountain",
-  "day": "2026-12-21",
-  "inches": 3
- },
- {
-  "resort": "Loon Mountain",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Loon Mountain",
-  "day": "2026-12-23",
-  "inches": 0
- },
- {
-  "resort": "Loon Mountain",
-  "day": "2026-12-24",
-  "inches": 0
- },
- {
-  "resort": "Loon Mountain",
-  "day": "2026-12-25",
-  "inches": 0.7
- },
- {
-  "resort": "Loon Mountain",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Loon Mountain",
-  "day": "2026-12-27",
-  "inches": 0.1
- },
- {
-  "resort": "Loon Mountain",
-  "day": "2026-12-28",
-  "inches": 10
- },
- {
-  "resort": "Sugarloaf",
-  "day": "2026-12-21",
-  "inches": 2
- },
- {
-  "resort": "Sugarloaf",
-  "day": "2026-12-22",
-  "inches": 0
- },
- {
-  "resort": "Sugarloaf",
-  "day": "2026-12-23",
-  "inches": 0.1
- },
- {
-  "resort": "Sugarloaf",
-  "day": "2026-12-24",
-  "inches": 0.1
- },
- {
-  "resort": "Sugarloaf",
-  "day": "2026-12-25",
-  "inches": 2
- },
- {
-  "resort": "Sugarloaf",
-  "day": "2026-12-26",
-  "inches": 0
- },
- {
-  "resort": "Sugarloaf",
+  "resort": "Telluride",
   "day": "2026-12-27",
   "inches": 0.4
  },
  {
-  "resort": "Sugarloaf",
+  "resort": "Telluride",
   "day": "2026-12-28",
-  "inches": 8
+  "inches": 0.2
+ },
+ {
+  "resort": "Telluride",
+  "day": "2026-12-29",
+  "inches": 0.6
+ },
+ {
+  "resort": "Sugarbush",
+  "day": "2026-12-22",
+  "inches": 0
+ },
+ {
+  "resort": "Sugarbush",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Sugarbush",
+  "day": "2026-12-24",
+  "inches": 0
+ },
+ {
+  "resort": "Sugarbush",
+  "day": "2026-12-25",
+  "inches": 7
+ },
+ {
+  "resort": "Sugarbush",
+  "day": "2026-12-26",
+  "inches": 0
+ },
+ {
+  "resort": "Sugarbush",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Sugarbush",
+  "day": "2026-12-28",
+  "inches": 21
+ },
+ {
+  "resort": "Sugarbush",
+  "day": "2026-12-29",
+  "inches": 4
+ },
+ {
+  "resort": "Okemo",
+  "day": "2026-12-22",
+  "inches": 0
+ },
+ {
+  "resort": "Okemo",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Okemo",
+  "day": "2026-12-24",
+  "inches": 0
+ },
+ {
+  "resort": "Okemo",
+  "day": "2026-12-25",
+  "inches": 3
+ },
+ {
+  "resort": "Okemo",
+  "day": "2026-12-26",
+  "inches": 0
+ },
+ {
+  "resort": "Okemo",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Okemo",
+  "day": "2026-12-28",
+  "inches": 16
+ },
+ {
+  "resort": "Okemo",
+  "day": "2026-12-29",
+  "inches": 1
+ },
+ {
+  "resort": "Sunday River",
+  "day": "2026-12-22",
+  "inches": 0
+ },
+ {
+  "resort": "Sunday River",
+  "day": "2026-12-23",
+  "inches": 0
+ },
+ {
+  "resort": "Sunday River",
+  "day": "2026-12-24",
+  "inches": 0
+ },
+ {
+  "resort": "Sunday River",
+  "day": "2026-12-25",
+  "inches": 3
+ },
+ {
+  "resort": "Sunday River",
+  "day": "2026-12-26",
+  "inches": 0
+ },
+ {
+  "resort": "Sunday River",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Sunday River",
+  "day": "2026-12-28",
+  "inches": 7
+ },
+ {
+  "resort": "Sunday River",
+  "day": "2026-12-29",
+  "inches": 0
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-22",
+  "inches": 6
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-23",
+  "inches": 0.4
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-24",
+  "inches": 0
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-25",
+  "inches": 0
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-26",
+  "inches": 0
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-27",
+  "inches": 0.1
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-28",
+  "inches": 0.6
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-29",
+  "inches": 0
  }
 ]

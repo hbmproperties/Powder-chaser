@@ -1,15 +1,15 @@
 [
  {
-  "updated": "2026-12-22",
-  "headline": "Four resorts are Firing: Kirkwood (86) leads, fully open ahead of a 36\" Christmas storm; Mt. Baker (78), Stevens Pass (77, reopened) and Alyeska (77, ~31\" falling now) follow. Mammoth, Palisades and Sugar Bowl are Corduroy (73–74) on split forecasts.",
+  "updated": "2026-12-23",
+  "headline": "Four resorts are Firing: Kirkwood (86) leads, fully open ahead of 31\" Fri–Sat Dec 25–26; Mt. Baker (85, 25–42\" now through Sat), Sugar Bowl (78) and Stevens Pass (75) follow. Mammoth is Corduroy (74).",
   "top_resort": "Kirkwood",
   "level": "Firing",
   "score": 86,
-  "storm": "Tahoe: cold storm Thu–Sat Dec 24–26 (Kirkwood 36\" on OnTheSnow; Sugar Bowl/Northstar 26–29\" on snow-forecast.com). Mammoth 15\" (OnTheSnow) vs 34\" (snow-forecast.com) Fri–Sat. Cascades: Wed–Thu Dec 23–24 (Stevens 18–24\", Baker 16–38\", Crystal 14–17\"). Alaska: Alyeska ~31\" Tue–Thu Dec 22–24 (two sources). Northeast: thaw and high wind Thu Dec 24, then 16–32\" Mon–Tue Dec 28–29 (days 7–8, one source).",
-  "window": "Kirkwood: Sun Dec 27 – Wed Dec 30; Mt. Baker and Stevens Pass: Fri Dec 25 – Mon Dec 28",
-  "confidence": "Medium for Tahoe and the Cascades (both sources show the storm, totals differ); medium-high for Alyeska; low for Northeast days 7–8. Many OnTheSnow resort pages were stale cached copies tonight, so most resorts were scored from OnTheSnow's US-wide report (7-day totals).",
-  "priced": "Kirkwood, Mt. Baker and Stevens Pass from LA, NYC, Miami and Atlanta (Alyeska is Firing but was not priced: limit of 3)",
+  "storm": "Tahoe: cold storm Fri–Sat Dec 25–26 (Kirkwood 31\", Sugar Bowl 28–31\"), then a second, bigger storm Tue–Wed Dec 29–30 (one source). Mammoth 17–21\" Thu–Sat. Cascades: Wed–Sat Dec 23–26 (Baker 25\" on snow-forecast.com, 42\" week on OnTheSnow; Stevens 19–24\"). Northeast: thaw and 75–80 mph gusts Thu Dec 24, then 20–35\" Mon–Wed Dec 28–30 (one source).",
+  "window": "Kirkwood and Sugar Bowl: Sun Dec 27 – Wed Dec 30; Mt. Baker: Fri Dec 25 – Mon Dec 28",
+  "confidence": "Medium for Tahoe (two sources agree on 28–31\" for Christmas, the Dec 29–30 storm is one source) and Mt. Baker (OnTheSnow daily page stale; snow-forecast.com plus OnTheSnow weekly total). Conditions from OnTheSnow's Dec 23 US report; several OnTheSnow resort pages were stale cached copies. Flight fares reused from the Dec 21 check.",
+  "priced": "Kirkwood, Mt. Baker and Sugar Bowl from LA, NYC, Miami and Atlanta (Stevens Pass is Firing but not priced: limit of 3)",
   "prices": "estimates",
-  "epic_alert": "Alyeska 77/100 Firing · 31\" Tue–Thu Dec 22–24"
+  "epic_alert": "Kirkwood 86/100 Firing · 31\" Fri–Sat Dec 25–26"
  }
 ]

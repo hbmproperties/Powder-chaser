@@ -1,15 +1,15 @@
 [
  {
-  "updated": "2026-12-23",
-  "headline": "Four resorts are Firing: Kirkwood (86) leads, fully open ahead of 31\" Fri–Sat Dec 25–26; Mt. Baker (85, 25–42\" now through Sat), Sugar Bowl (78) and Stevens Pass (75) follow. Mammoth is Corduroy (74).",
-  "top_resort": "Kirkwood",
+  "updated": "2026-12-24",
+  "headline": "Four resorts are Firing: Mammoth (83) and Kirkwood (83) ahead of a monster Sierra storm Dec 29–31 (107\" and 72\" on OnTheSnow), Mt. Baker (81) and Sugar Bowl (75); Palisades, Northstar and Stevens Pass are Corduroy.",
+  "top_resort": "Mammoth Mountain",
   "level": "Firing",
-  "score": 86,
-  "storm": "Tahoe: cold storm Fri–Sat Dec 25–26 (Kirkwood 31\", Sugar Bowl 28–31\"), then a second, bigger storm Tue–Wed Dec 29–30 (one source). Mammoth 17–21\" Thu–Sat. Cascades: Wed–Sat Dec 23–26 (Baker 25\" on snow-forecast.com, 42\" week on OnTheSnow; Stevens 19–24\"). Northeast: thaw and 75–80 mph gusts Thu Dec 24, then 20–35\" Mon–Wed Dec 28–30 (one source).",
-  "window": "Kirkwood and Sugar Bowl: Sun Dec 27 – Wed Dec 30; Mt. Baker: Fri Dec 25 – Mon Dec 28",
-  "confidence": "Medium for Tahoe (two sources agree on 28–31\" for Christmas, the Dec 29–30 storm is one source) and Mt. Baker (OnTheSnow daily page stale; snow-forecast.com plus OnTheSnow weekly total). Conditions from OnTheSnow's Dec 23 US report; several OnTheSnow resort pages were stale cached copies. Flight fares reused from the Dec 21 check.",
-  "priced": "Kirkwood, Mt. Baker and Sugar Bowl from LA, NYC, Miami and Atlanta (Stevens Pass is Firing but not priced: limit of 3)",
+  "score": 83,
+  "storm": "Sierra: 11–21\" Fri–Sat Dec 25–26, then a huge storm Tue–Thu Dec 29–31 (Mammoth 107\", Kirkwood 72\", Palisades/Northstar 60\" on OnTheSnow; snow-forecast.com only runs to Tue). Cascades: Baker 19\", Stevens 24\" Thu–Sat Dec 24–26. Vermont: rain Thu, then Stowe 24\" Mon–Wed Dec 28–30. Rockies mostly dry.",
+  "window": "Mammoth: Fri Jan 1 – Sun Jan 3; Kirkwood: Fri Jan 1 – Mon Jan 4; Mt. Baker: Fri Dec 25 – Mon Dec 28",
+  "confidence": "Medium-low for the Dec 29–31 Sierra storm (one source, days 6–8); medium for Christmas totals (two sources). Many OnTheSnow pages were stale copies: Utah, Wyoming, Montana, Idaho, NM, PNW and Alaska conditions not refreshed. Kirkwood and Baker fares reused from Dec 21.",
+  "priced": "Mammoth Mountain, Kirkwood and Mt. Baker from LA, NYC, Miami and Atlanta (Sugar Bowl is Firing but not priced: limit of 3)",
   "prices": "estimates",
-  "epic_alert": "Kirkwood 86/100 Firing · 31\" Fri–Sat Dec 25–26"
+  "epic_alert": "Mammoth Mountain 83/100 Firing · 107\" Tue–Thu Dec 29–31 (1 source)"
  }
 ]

@@ -1,12 +1,282 @@
 [
  {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Flight option 1",
+  "choice": "JSX · BUR–RNO nonstop + ~3 hr drive",
+  "price": 1038,
+  "unit": "person",
+  "detail": "Est. — Out Fri Jan 1, back Sun Jan 3; then US-395 to Mammoth (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Flight option 2",
+  "choice": "Advanced Air · HHR–MMH nonstop",
+  "price": 575,
+  "unit": "person",
+  "detail": "Est. — ~1 hr; Expedia shows $569–580 round trip for Dec 31–Jan 1; Thu–Sun service, free LAX–HHR shuttle"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Flight option 3",
+  "choice": "United · LAX–RNO nonstop + ~3 hr drive",
+  "price": 815,
+  "unit": "person",
+  "detail": "Est. — Out Fri Jan 1, back Sun Jan 3 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 1",
+  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
+  "price": 748,
+  "unit": "room",
+  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 2",
+  "choice": "Mammoth Mountain Inn",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across from Main Lodge lifts"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 3",
+  "choice": "Alpenhof Lodge",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across the street from the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 4",
+  "choice": "Juniper Springs Resort (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 5",
+  "choice": "The Village Lodge (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; at the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Lift ticket",
+  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
+  "price": 627,
+  "unit": "person",
+  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Flight option 1",
+  "choice": "JetBlue · JFK–RNO nonstop + ~3 hr drive",
+  "price": 1484,
+  "unit": "person",
+  "detail": "Est. — Only nonstop; American 1 stop ~$861 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 1",
+  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
+  "price": 748,
+  "unit": "room",
+  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 2",
+  "choice": "Mammoth Mountain Inn",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across from Main Lodge lifts"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 3",
+  "choice": "Alpenhof Lodge",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across the street from the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 4",
+  "choice": "Juniper Springs Resort (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 5",
+  "choice": "The Village Lodge (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; at the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Lift ticket",
+  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
+  "price": 627,
+  "unit": "person",
+  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Flight option 1",
+  "choice": "American · MIA–RNO, 1 stop + ~3 hr drive",
+  "price": 615,
+  "unit": "person",
+  "detail": "Est. — No nonstop; cheapest (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 1",
+  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
+  "price": 748,
+  "unit": "room",
+  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 2",
+  "choice": "Mammoth Mountain Inn",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across from Main Lodge lifts"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 3",
+  "choice": "Alpenhof Lodge",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across the street from the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 4",
+  "choice": "Juniper Springs Resort (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 5",
+  "choice": "The Village Lodge (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; at the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Lift ticket",
+  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
+  "price": 627,
+  "unit": "person",
+  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Flight option 1",
+  "choice": "Delta · ATL–RNO nonstop + ~3 hr drive",
+  "price": 1307,
+  "unit": "person",
+  "detail": "Est. — Evening flight; Frontier 1 stop ~$1,025 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 1",
+  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
+  "price": 748,
+  "unit": "room",
+  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 2",
+  "choice": "Mammoth Mountain Inn",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across from Main Lodge lifts"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 3",
+  "choice": "Alpenhof Lodge",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across the street from the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 4",
+  "choice": "Juniper Springs Resort (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 5",
+  "choice": "The Village Lodge (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; at the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Lift ticket",
+  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
+  "price": 627,
+  "unit": "person",
+  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
+ },
+ {
   "resort": "Kirkwood",
   "origin": "LA",
   "item": "Flight option 1",
   "choice": "JSX · BUR–RNO nonstop",
   "price": 1038,
   "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 3:05–4:30 PM, back Wed Dec 30. The 12:20 PM flight is $1,298 (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. The 12:20 PM flight is $1,298 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
   "resort": "Kirkwood",
@@ -15,7 +285,7 @@
   "choice": "Southwest · BUR–RNO nonstop",
   "price": 806,
   "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 8:55–10:25 PM, back Wed Dec 30. The 8:25 AM flight is $840; no American nonstop (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. The 8:25 AM flight is $840; no American nonstop (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
   "resort": "Kirkwood",
@@ -24,7 +294,7 @@
   "choice": "United · LAX–RNO nonstop",
   "price": 815,
   "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 12:45–2:23 PM, back Wed Dec 30 (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
   "resort": "Kirkwood",
@@ -75,10 +345,10 @@
   "resort": "Kirkwood",
   "origin": "LA",
   "item": "Lift ticket",
-  "choice": "3 days, Mon–Wed Dec 28–30 (adult)",
+  "choice": "3 days, Sat–Mon Jan 2–4 (adult)",
   "price": 510,
   "unit": "person",
-  "detail": "Est. — Approximate: $170/day, today's online adult rate × 3; holiday dates may cost more. Limited daily tickets, refundable. On Epic; Epic Local blacked out Dec 26–31"
+  "detail": "Est. — Approximate: $170/day, today's online adult rate × 3; holiday dates may cost more. Limited daily tickets, refundable. On Epic; Epic Local blackout Dec 26–31 doesn't hit Jan 2–4"
  },
  {
   "resort": "Kirkwood",
@@ -87,7 +357,7 @@
   "choice": "JetBlue · JFK–RNO nonstop",
   "price": 1484,
   "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 9:25 AM–1:16 PM, back Wed Dec 30. Only nonstop; American with 1 stop is $861 (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. Only nonstop; American with 1 stop is $861 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
   "resort": "Kirkwood",
@@ -138,10 +408,10 @@
   "resort": "Kirkwood",
   "origin": "NYC",
   "item": "Lift ticket",
-  "choice": "3 days, Mon–Wed Dec 28–30 (adult)",
+  "choice": "3 days, Sat–Mon Jan 2–4 (adult)",
   "price": 510,
   "unit": "person",
-  "detail": "Est. — Approximate: $170/day, today's online adult rate × 3; holiday dates may cost more. Limited daily tickets, refundable. On Epic; Epic Local blacked out Dec 26–31"
+  "detail": "Est. — Approximate: $170/day, today's online adult rate × 3; holiday dates may cost more. Limited daily tickets, refundable. On Epic; Epic Local blackout Dec 26–31 doesn't hit Jan 2–4"
  },
  {
   "resort": "Kirkwood",
@@ -150,7 +420,7 @@
   "choice": "American · MIA–RNO, 1 stop",
   "price": 615,
   "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 6:48 AM–12:10 PM via Phoenix, back Wed Dec 30. No nonstop; cheapest (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. No nonstop; cheapest (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
   "resort": "Kirkwood",
@@ -201,10 +471,10 @@
   "resort": "Kirkwood",
   "origin": "MIA",
   "item": "Lift ticket",
-  "choice": "3 days, Mon–Wed Dec 28–30 (adult)",
+  "choice": "3 days, Sat–Mon Jan 2–4 (adult)",
   "price": 510,
   "unit": "person",
-  "detail": "Est. — Approximate: $170/day, today's online adult rate × 3; holiday dates may cost more. Limited daily tickets, refundable. On Epic; Epic Local blacked out Dec 26–31"
+  "detail": "Est. — Approximate: $170/day, today's online adult rate × 3; holiday dates may cost more. Limited daily tickets, refundable. On Epic; Epic Local blackout Dec 26–31 doesn't hit Jan 2–4"
  },
  {
   "resort": "Kirkwood",
@@ -213,7 +483,7 @@
   "choice": "Delta · ATL–RNO nonstop",
   "price": 1307,
   "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 7:59–9:58 PM, back Wed Dec 30. Only nonstop; Frontier with 1 stop is $1,025 (arrives noon) (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. Only nonstop; Frontier with 1 stop is $1,025 (arrives noon) (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
   "resort": "Kirkwood",
@@ -264,10 +534,10 @@
   "resort": "Kirkwood",
   "origin": "ATL",
   "item": "Lift ticket",
-  "choice": "3 days, Mon–Wed Dec 28–30 (adult)",
+  "choice": "3 days, Sat–Mon Jan 2–4 (adult)",
   "price": 510,
   "unit": "person",
-  "detail": "Est. — Approximate: $170/day, today's online adult rate × 3; holiday dates may cost more. Limited daily tickets, refundable. On Epic; Epic Local blacked out Dec 26–31"
+  "detail": "Est. — Approximate: $170/day, today's online adult rate × 3; holiday dates may cost more. Limited daily tickets, refundable. On Epic; Epic Local blackout Dec 26–31 doesn't hit Jan 2–4"
  },
  {
   "resort": "Mt. Baker",
@@ -538,275 +808,5 @@
   "price": 346,
   "unit": "person",
   "detail": "Est. — $115.42/day peak and holiday rate × 3, before 8.3% tax (checked Dec 19). Sold only at the ski area on the day; no reservations, not on any pass"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "LA",
-  "item": "Flight option 1",
-  "choice": "JSX · BUR–RNO nonstop",
-  "price": 1038,
-  "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 3:05–4:30 PM, back Wed Dec 30. The 12:20 PM flight is $1,298 (fare seen Dec 21)"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "LA",
-  "item": "Flight option 2",
-  "choice": "Southwest · BUR–RNO nonstop",
-  "price": 806,
-  "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 8:55–10:25 PM, back Wed Dec 30. The 8:25 AM flight is $840; no American nonstop (fare seen Dec 21)"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "LA",
-  "item": "Flight option 3",
-  "choice": "United · LAX–RNO nonstop",
-  "price": 815,
-  "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 12:45–2:23 PM, back Wed Dec 30 (fare seen Dec 21)"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "LA",
-  "item": "Hotel 1",
-  "choice": "Gravity Haus Truckee-Tahoe (4-star, 9.6/10)",
-  "price": 669,
-  "unit": "room",
-  "detail": "Est. — $223/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Truckee, ~9 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "LA",
-  "item": "Hotel 2",
-  "choice": "Donner Lake Inn (2-star, 9.6/10)",
-  "price": 561,
-  "unit": "room",
-  "detail": "Est. — $187/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Donner Lake, ~3 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "LA",
-  "item": "Hotel 3",
-  "choice": "Cedar Glen Lodge (2-star, 9.4/10)",
-  "price": 402,
-  "unit": "room",
-  "detail": "Est. — $134/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Tahoe Vista, ~15 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "LA",
-  "item": "Hotel 4",
-  "choice": "Hyatt Regency Lake Tahoe (4.5-star, 9.2/10)",
-  "price": 1167,
-  "unit": "room",
-  "detail": "Est. — $389/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Incline Village, ~21 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "LA",
-  "item": "Hotel 5",
-  "choice": "Martis Valley Lodge, Tapestry by Hilton (4-star, 9.0/10)",
-  "price": 576,
-  "unit": "room",
-  "detail": "Est. — $192/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Truckee, ~10 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "LA",
-  "item": "Lift ticket",
-  "choice": "3 days, Mon–Wed Dec 28–30 (adult)",
-  "price": 492,
-  "unit": "person",
-  "detail": "Est. — $164/day online holiday starting rate × 3 (window up to $249/day); Dec 19–Jan 3 is peak, Select Packs blacked out. Mountain Collective: 2 free days. No reservations needed"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "NYC",
-  "item": "Flight option 1",
-  "choice": "JetBlue · JFK–RNO nonstop",
-  "price": 1484,
-  "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 9:25 AM–1:16 PM, back Wed Dec 30. Only nonstop; American with 1 stop is $861 (fare seen Dec 21)"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "NYC",
-  "item": "Hotel 1",
-  "choice": "Gravity Haus Truckee-Tahoe (4-star, 9.6/10)",
-  "price": 669,
-  "unit": "room",
-  "detail": "Est. — $223/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Truckee, ~9 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "NYC",
-  "item": "Hotel 2",
-  "choice": "Donner Lake Inn (2-star, 9.6/10)",
-  "price": 561,
-  "unit": "room",
-  "detail": "Est. — $187/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Donner Lake, ~3 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "NYC",
-  "item": "Hotel 3",
-  "choice": "Cedar Glen Lodge (2-star, 9.4/10)",
-  "price": 402,
-  "unit": "room",
-  "detail": "Est. — $134/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Tahoe Vista, ~15 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "NYC",
-  "item": "Hotel 4",
-  "choice": "Hyatt Regency Lake Tahoe (4.5-star, 9.2/10)",
-  "price": 1167,
-  "unit": "room",
-  "detail": "Est. — $389/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Incline Village, ~21 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "NYC",
-  "item": "Hotel 5",
-  "choice": "Martis Valley Lodge, Tapestry by Hilton (4-star, 9.0/10)",
-  "price": 576,
-  "unit": "room",
-  "detail": "Est. — $192/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Truckee, ~10 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "NYC",
-  "item": "Lift ticket",
-  "choice": "3 days, Mon–Wed Dec 28–30 (adult)",
-  "price": 492,
-  "unit": "person",
-  "detail": "Est. — $164/day online holiday starting rate × 3 (window up to $249/day); Dec 19–Jan 3 is peak, Select Packs blacked out. Mountain Collective: 2 free days. No reservations needed"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "MIA",
-  "item": "Flight option 1",
-  "choice": "American · MIA–RNO, 1 stop",
-  "price": 615,
-  "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 6:48 AM–12:10 PM via Phoenix, back Wed Dec 30. No nonstop; cheapest (fare seen Dec 21)"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "MIA",
-  "item": "Hotel 1",
-  "choice": "Gravity Haus Truckee-Tahoe (4-star, 9.6/10)",
-  "price": 669,
-  "unit": "room",
-  "detail": "Est. — $223/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Truckee, ~9 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "MIA",
-  "item": "Hotel 2",
-  "choice": "Donner Lake Inn (2-star, 9.6/10)",
-  "price": 561,
-  "unit": "room",
-  "detail": "Est. — $187/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Donner Lake, ~3 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "MIA",
-  "item": "Hotel 3",
-  "choice": "Cedar Glen Lodge (2-star, 9.4/10)",
-  "price": 402,
-  "unit": "room",
-  "detail": "Est. — $134/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Tahoe Vista, ~15 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "MIA",
-  "item": "Hotel 4",
-  "choice": "Hyatt Regency Lake Tahoe (4.5-star, 9.2/10)",
-  "price": 1167,
-  "unit": "room",
-  "detail": "Est. — $389/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Incline Village, ~21 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "MIA",
-  "item": "Hotel 5",
-  "choice": "Martis Valley Lodge, Tapestry by Hilton (4-star, 9.0/10)",
-  "price": 576,
-  "unit": "room",
-  "detail": "Est. — $192/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Truckee, ~10 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "MIA",
-  "item": "Lift ticket",
-  "choice": "3 days, Mon–Wed Dec 28–30 (adult)",
-  "price": 492,
-  "unit": "person",
-  "detail": "Est. — $164/day online holiday starting rate × 3 (window up to $249/day); Dec 19–Jan 3 is peak, Select Packs blacked out. Mountain Collective: 2 free days. No reservations needed"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "ATL",
-  "item": "Flight option 1",
-  "choice": "Delta · ATL–RNO nonstop",
-  "price": 1307,
-  "unit": "person",
-  "detail": "Est. — Out Sun Dec 27 7:59–9:58 PM, back Wed Dec 30. Only nonstop; Frontier with 1 stop is $1,025 (arrives noon) (fare seen Dec 21)"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "ATL",
-  "item": "Hotel 1",
-  "choice": "Gravity Haus Truckee-Tahoe (4-star, 9.6/10)",
-  "price": 669,
-  "unit": "room",
-  "detail": "Est. — $223/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Truckee, ~9 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "ATL",
-  "item": "Hotel 2",
-  "choice": "Donner Lake Inn (2-star, 9.6/10)",
-  "price": 561,
-  "unit": "room",
-  "detail": "Est. — $187/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Donner Lake, ~3 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "ATL",
-  "item": "Hotel 3",
-  "choice": "Cedar Glen Lodge (2-star, 9.4/10)",
-  "price": 402,
-  "unit": "room",
-  "detail": "Est. — $134/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Tahoe Vista, ~15 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "ATL",
-  "item": "Hotel 4",
-  "choice": "Hyatt Regency Lake Tahoe (4.5-star, 9.2/10)",
-  "price": 1167,
-  "unit": "room",
-  "detail": "Est. — $389/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Incline Village, ~21 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "ATL",
-  "item": "Hotel 5",
-  "choice": "Martis Valley Lodge, Tapestry by Hilton (4-star, 9.0/10)",
-  "price": 576,
-  "unit": "room",
-  "detail": "Est. — $192/night × 3 nights, before tax (hotels.com January sample rate; holiday nights likely higher); Truckee, ~10 mi to Sugar Bowl"
- },
- {
-  "resort": "Sugar Bowl",
-  "origin": "ATL",
-  "item": "Lift ticket",
-  "choice": "3 days, Mon–Wed Dec 28–30 (adult)",
-  "price": 492,
-  "unit": "person",
-  "detail": "Est. — $164/day online holiday starting rate × 3 (window up to $249/day); Dec 19–Jan 3 is peak, Select Packs blacked out. Mountain Collective: 2 free days. No reservations needed"
  }
 ]

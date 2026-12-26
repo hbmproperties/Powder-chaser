@@ -1,15 +1,15 @@
 [
  {
-  "updated": "2026-12-24",
-  "headline": "Four resorts are Firing: Mammoth (83) and Kirkwood (83) ahead of a monster Sierra storm Dec 29–31 (107\" and 72\" on OnTheSnow), Mt. Baker (81) and Sugar Bowl (75); Palisades, Northstar and Stevens Pass are Corduroy.",
+  "updated": "2026-12-25",
+  "headline": "Four Sierra resorts are Firing — Mammoth (86), Kirkwood (86), Sugar Bowl (84) and Northstar (75) — with feet of snow forecast Mon Dec 28–Fri Jan 1; Palisades, Mt. Baker and the rest of the Cascades are Corduroy.",
   "top_resort": "Mammoth Mountain",
   "level": "Firing",
-  "score": 83,
-  "storm": "Sierra: 11–21\" Fri–Sat Dec 25–26, then a huge storm Tue–Thu Dec 29–31 (Mammoth 107\", Kirkwood 72\", Palisades/Northstar 60\" on OnTheSnow; snow-forecast.com only runs to Tue). Cascades: Baker 19\", Stevens 24\" Thu–Sat Dec 24–26. Vermont: rain Thu, then Stowe 24\" Mon–Wed Dec 28–30. Rockies mostly dry.",
-  "window": "Mammoth: Fri Jan 1 – Sun Jan 3; Kirkwood: Fri Jan 1 – Mon Jan 4; Mt. Baker: Fri Dec 25 – Mon Dec 28",
-  "confidence": "Medium-low for the Dec 29–31 Sierra storm (one source, days 6–8); medium for Christmas totals (two sources). Many OnTheSnow pages were stale copies: Utah, Wyoming, Montana, Idaho, NM, PNW and Alaska conditions not refreshed. Kirkwood and Baker fares reused from Dec 21.",
-  "priced": "Mammoth Mountain, Kirkwood and Mt. Baker from LA, NYC, Miami and Atlanta (Sugar Bowl is Firing but not priced: limit of 3)",
+  "score": 86,
+  "storm": "Sierra: 9–15\" Sat Dec 26, bluebird Sun Dec 27, then a multi-day storm late Mon Dec 28–Fri Jan 1 (Mammoth ~103\", Kirkwood ~71\", Sugar Bowl ~64\", Northstar/Palisades ~60\" Tue–Thu); possible break Jan 2–3. Cascades: 9\" Sat, light after. Utah weak systems; Colorado dry until a bigger storm Jan 2–3 (OpenSnow).",
+  "window": "Mammoth: Fri Jan 1 – Sun Jan 3; Kirkwood: Fri Jan 1 – Mon Jan 4; Sugar Bowl: Fri Jan 1 – Mon Jan 4",
+  "confidence": "Medium for the Dec 28–Jan 1 Sierra storm (OnTheSnow Dec 24 numbers + snow-forecast.com and OpenSnow agree on a big storm; exact totals uncertain). OnTheSnow pages were all stale copies tonight, so Utah, Rockies, WY/MT/ID/NM, Alaska, Big Bear and the East were not refreshed (Dec 21–24 data kept). Flights reused from Dec 21.",
+  "priced": "Mammoth Mountain, Kirkwood and Sugar Bowl from LA, NYC, Miami and Atlanta (Northstar is Firing but not priced: limit of 3)",
   "prices": "estimates",
-  "epic_alert": "Mammoth Mountain 83/100 Firing · 107\" Tue–Thu Dec 29–31 (1 source)"
+  "epic_alert": "Mammoth Mountain 86/100 Firing · 103\" Tue–Thu Dec 29–31"
  }
 ]

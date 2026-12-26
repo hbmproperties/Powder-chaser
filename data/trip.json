@@ -540,273 +540,273 @@
   "detail": "Est. — Approximate: $170/day, today's online adult rate × 3; holiday dates may cost more. Limited daily tickets, refundable. On Epic; Epic Local blackout Dec 26–31 doesn't hit Jan 2–4"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "LA",
   "item": "Flight option 1",
-  "choice": "American · LAX–SEA nonstop",
-  "price": 457,
+  "choice": "JSX · BUR–RNO nonstop + ~50 min drive",
+  "price": 1038,
   "unit": "person",
-  "detail": "Est. — Out Fri Dec 25 12:45–3:57 PM, back Mon Dec 28. No JetBlue or JSX nonstop to Seattle (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. The 12:20 PM flight is $1,298 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "LA",
   "item": "Flight option 2",
-  "choice": "Delta · LAX–SEA nonstop",
-  "price": 457,
+  "choice": "Southwest · BUR–RNO nonstop + ~50 min drive",
+  "price": 806,
   "unit": "person",
-  "detail": "Est. — Out Fri Dec 25 7:35–10:33 AM, back Mon Dec 28 (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. The 8:25 AM flight is $840; no American nonstop (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "LA",
   "item": "Flight option 3",
-  "choice": "Alaska · LAX–SEA nonstop",
-  "price": 457,
+  "choice": "United · LAX–RNO nonstop + ~50 min drive",
+  "price": 815,
   "unit": "person",
-  "detail": "Est. — Out Fri Dec 25 6:00–9:00 AM, back Mon Dec 28; Alaska flights almost hourly at this fare (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "LA",
   "item": "Hotel 1",
-  "choice": "The Chrysalis Inn & Spa Bellingham (4-star)",
-  "price": 984,
+  "choice": "Gravity Haus Truckee-Tahoe (9.6/10)",
+  "price": 630,
   "unit": "room",
-  "detail": "Est. — $328/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $210/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~9 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "LA",
   "item": "Hotel 2",
-  "choice": "Hotel Leo (4-star, 4.4)",
-  "price": 516,
+  "choice": "SpringHill Suites by Marriott Truckee Lake Tahoe (9.2/10)",
+  "price": 687,
   "unit": "room",
-  "detail": "Est. — $172/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $229/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~9 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "LA",
   "item": "Hotel 3",
-  "choice": "Cobblestone Hotel & Suites - Lynden (4-star, 4.4)",
-  "price": 336,
+  "choice": "Hyatt Regency Lake Tahoe Resort, Spa and Casino (9.2/10)",
+  "price": 1167,
   "unit": "room",
-  "detail": "Est. — $112/night × 3 nights, before tax; Lynden, about 1h 15m via SR-542"
+  "detail": "Est. — $389/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Incline Village, ~21 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "LA",
   "item": "Hotel 4",
-  "choice": "Holiday Inn & Suites Bellingham (3-star, 4.4)",
-  "price": 315,
+  "choice": "Martis Valley Lodge, Tapestry Collection by Hilton (9.0/10)",
+  "price": 555,
   "unit": "room",
-  "detail": "Est. — $105/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $185/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~10 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "LA",
   "item": "Hotel 5",
-  "choice": "Best Western Plus Bellingham (3-star, 4.4)",
-  "price": 258,
+  "choice": "Truckee Donner Lodge (8.8/10)",
+  "price": 630,
   "unit": "room",
-  "detail": "Est. — $86/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $210/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Donner Lake, ~6 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "LA",
   "item": "Lift ticket",
-  "choice": "3 days, Sat–Mon Dec 26–28 (adult)",
-  "price": 346,
+  "choice": "3 days, Sat–Mon Jan 2–4 (adult)",
+  "price": 427,
   "unit": "person",
-  "detail": "Est. — $115.42/day peak and holiday rate × 3, before 8.3% tax (checked Dec 19). Sold only at the ski area on the day; no reservations, not on any pass"
+  "detail": "Est. — online starting rates $164 Sat/holiday × 2 + $99 Mon (prices flex with demand; window $249/$189). Limited day tickets drop daily; no reservation needed. Mountain Collective; not Ikon/Epic"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "NYC",
   "item": "Flight option 1",
-  "choice": "Alaska · JFK–SEA nonstop",
-  "price": 742,
+  "choice": "JetBlue · JFK–RNO nonstop + ~50 min drive",
+  "price": 1484,
   "unit": "person",
-  "detail": "Est. — Out Fri Dec 25 7:00–10:40 AM, back Mon Dec 28. Delta same price (7:05 AM); no JetBlue, American only with 1 stop ($654) (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. Only nonstop; American with 1 stop is $861 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "NYC",
   "item": "Hotel 1",
-  "choice": "The Chrysalis Inn & Spa Bellingham (4-star)",
-  "price": 984,
+  "choice": "Gravity Haus Truckee-Tahoe (9.6/10)",
+  "price": 630,
   "unit": "room",
-  "detail": "Est. — $328/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $210/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~9 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "NYC",
   "item": "Hotel 2",
-  "choice": "Hotel Leo (4-star, 4.4)",
-  "price": 516,
+  "choice": "SpringHill Suites by Marriott Truckee Lake Tahoe (9.2/10)",
+  "price": 687,
   "unit": "room",
-  "detail": "Est. — $172/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $229/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~9 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "NYC",
   "item": "Hotel 3",
-  "choice": "Cobblestone Hotel & Suites - Lynden (4-star, 4.4)",
-  "price": 336,
+  "choice": "Hyatt Regency Lake Tahoe Resort, Spa and Casino (9.2/10)",
+  "price": 1167,
   "unit": "room",
-  "detail": "Est. — $112/night × 3 nights, before tax; Lynden, about 1h 15m via SR-542"
+  "detail": "Est. — $389/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Incline Village, ~21 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "NYC",
   "item": "Hotel 4",
-  "choice": "Holiday Inn & Suites Bellingham (3-star, 4.4)",
-  "price": 315,
+  "choice": "Martis Valley Lodge, Tapestry Collection by Hilton (9.0/10)",
+  "price": 555,
   "unit": "room",
-  "detail": "Est. — $105/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $185/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~10 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "NYC",
   "item": "Hotel 5",
-  "choice": "Best Western Plus Bellingham (3-star, 4.4)",
-  "price": 258,
+  "choice": "Truckee Donner Lodge (8.8/10)",
+  "price": 630,
   "unit": "room",
-  "detail": "Est. — $86/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $210/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Donner Lake, ~6 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "NYC",
   "item": "Lift ticket",
-  "choice": "3 days, Sat–Mon Dec 26–28 (adult)",
-  "price": 346,
+  "choice": "3 days, Sat–Mon Jan 2–4 (adult)",
+  "price": 427,
   "unit": "person",
-  "detail": "Est. — $115.42/day peak and holiday rate × 3, before 8.3% tax (checked Dec 19). Sold only at the ski area on the day; no reservations, not on any pass"
+  "detail": "Est. — online starting rates $164 Sat/holiday × 2 + $99 Mon (prices flex with demand; window $249/$189). Limited day tickets drop daily; no reservation needed. Mountain Collective; not Ikon/Epic"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "MIA",
   "item": "Flight option 1",
-  "choice": "American · MIA–SEA nonstop",
-  "price": 667,
+  "choice": "American · MIA–RNO, 1 stop + ~50 min drive",
+  "price": 615,
   "unit": "person",
-  "detail": "Est. — Out Fri Dec 25 7:55–11:57 AM, back Mon Dec 28. Cheapest nonstop (Delta same price) (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. No nonstop; cheapest (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "MIA",
   "item": "Hotel 1",
-  "choice": "The Chrysalis Inn & Spa Bellingham (4-star)",
-  "price": 984,
+  "choice": "Gravity Haus Truckee-Tahoe (9.6/10)",
+  "price": 630,
   "unit": "room",
-  "detail": "Est. — $328/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $210/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~9 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "MIA",
   "item": "Hotel 2",
-  "choice": "Hotel Leo (4-star, 4.4)",
-  "price": 516,
+  "choice": "SpringHill Suites by Marriott Truckee Lake Tahoe (9.2/10)",
+  "price": 687,
   "unit": "room",
-  "detail": "Est. — $172/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $229/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~9 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "MIA",
   "item": "Hotel 3",
-  "choice": "Cobblestone Hotel & Suites - Lynden (4-star, 4.4)",
-  "price": 336,
+  "choice": "Hyatt Regency Lake Tahoe Resort, Spa and Casino (9.2/10)",
+  "price": 1167,
   "unit": "room",
-  "detail": "Est. — $112/night × 3 nights, before tax; Lynden, about 1h 15m via SR-542"
+  "detail": "Est. — $389/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Incline Village, ~21 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "MIA",
   "item": "Hotel 4",
-  "choice": "Holiday Inn & Suites Bellingham (3-star, 4.4)",
-  "price": 315,
+  "choice": "Martis Valley Lodge, Tapestry Collection by Hilton (9.0/10)",
+  "price": 555,
   "unit": "room",
-  "detail": "Est. — $105/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $185/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~10 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "MIA",
   "item": "Hotel 5",
-  "choice": "Best Western Plus Bellingham (3-star, 4.4)",
-  "price": 258,
+  "choice": "Truckee Donner Lodge (8.8/10)",
+  "price": 630,
   "unit": "room",
-  "detail": "Est. — $86/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $210/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Donner Lake, ~6 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "MIA",
   "item": "Lift ticket",
-  "choice": "3 days, Sat–Mon Dec 26–28 (adult)",
-  "price": 346,
+  "choice": "3 days, Sat–Mon Jan 2–4 (adult)",
+  "price": 427,
   "unit": "person",
-  "detail": "Est. — $115.42/day peak and holiday rate × 3, before 8.3% tax (checked Dec 19). Sold only at the ski area on the day; no reservations, not on any pass"
+  "detail": "Est. — online starting rates $164 Sat/holiday × 2 + $99 Mon (prices flex with demand; window $249/$189). Limited day tickets drop daily; no reservation needed. Mountain Collective; not Ikon/Epic"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "ATL",
   "item": "Flight option 1",
-  "choice": "Delta · ATL–SEA nonstop",
-  "price": 1012,
+  "choice": "Delta · ATL–RNO nonstop + ~50 min drive",
+  "price": 1307,
   "unit": "person",
-  "detail": "Est. — Out Fri Dec 25 7:35–10:23 AM, back Mon Dec 28. Cheapest nonstop; Frontier with 1 stop is $530 (fare seen Dec 21)"
+  "detail": "Est. — Out Fri Jan 1, back Mon Jan 4. Only nonstop; Frontier with 1 stop is $1,025 (arrives noon) (fare seen Dec 21 for Dec 27–30 travel; Jan 1–4 not rechecked)"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "ATL",
   "item": "Hotel 1",
-  "choice": "The Chrysalis Inn & Spa Bellingham (4-star)",
-  "price": 984,
+  "choice": "Gravity Haus Truckee-Tahoe (9.6/10)",
+  "price": 630,
   "unit": "room",
-  "detail": "Est. — $328/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $210/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~9 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "ATL",
   "item": "Hotel 2",
-  "choice": "Hotel Leo (4-star, 4.4)",
-  "price": 516,
+  "choice": "SpringHill Suites by Marriott Truckee Lake Tahoe (9.2/10)",
+  "price": 687,
   "unit": "room",
-  "detail": "Est. — $172/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $229/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~9 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "ATL",
   "item": "Hotel 3",
-  "choice": "Cobblestone Hotel & Suites - Lynden (4-star, 4.4)",
-  "price": 336,
+  "choice": "Hyatt Regency Lake Tahoe Resort, Spa and Casino (9.2/10)",
+  "price": 1167,
   "unit": "room",
-  "detail": "Est. — $112/night × 3 nights, before tax; Lynden, about 1h 15m via SR-542"
+  "detail": "Est. — $389/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Incline Village, ~21 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "ATL",
   "item": "Hotel 4",
-  "choice": "Holiday Inn & Suites Bellingham (3-star, 4.4)",
-  "price": 315,
+  "choice": "Martis Valley Lodge, Tapestry Collection by Hilton (9.0/10)",
+  "price": 555,
   "unit": "room",
-  "detail": "Est. — $105/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $185/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Truckee, ~10 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "ATL",
   "item": "Hotel 5",
-  "choice": "Best Western Plus Bellingham (3-star, 4.4)",
-  "price": 258,
+  "choice": "Truckee Donner Lodge (8.8/10)",
+  "price": 630,
   "unit": "room",
-  "detail": "Est. — $86/night × 3 nights, before tax; Bellingham, the main hotel town, about 1h 15m to the ski area on SR-542"
+  "detail": "Est. — $210/night × 3 nights, before tax (Expedia rate seen for January dates; New Year rates likely higher). Donner Lake, ~6 mi to Sugar Bowl"
  },
  {
-  "resort": "Mt. Baker",
+  "resort": "Sugar Bowl",
   "origin": "ATL",
   "item": "Lift ticket",
-  "choice": "3 days, Sat–Mon Dec 26–28 (adult)",
-  "price": 346,
+  "choice": "3 days, Sat–Mon Jan 2–4 (adult)",
+  "price": 427,
   "unit": "person",
-  "detail": "Est. — $115.42/day peak and holiday rate × 3, before 8.3% tax (checked Dec 19). Sold only at the ski area on the day; no reservations, not on any pass"
+  "detail": "Est. — online starting rates $164 Sat/holiday × 2 + $99 Mon (prices flex with demand; window $249/$189). Limited day tickets drop daily; no reservation needed. Mountain Collective; not Ikon/Epic"
  }
 ]

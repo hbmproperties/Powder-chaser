@@ -1,48 +1,8 @@
 [
  {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-25",
-  "inches": 0.4
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-26",
-  "inches": 11.4
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-29",
-  "inches": 4.7
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-30",
-  "inches": 61
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-31",
-  "inches": 37
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-25",
-  "inches": 0.4
- },
- {
   "resort": "Kirkwood",
   "day": "2026-12-26",
-  "inches": 15.4
+  "inches": 19
  },
  {
   "resort": "Kirkwood",
@@ -52,32 +12,77 @@
  {
   "resort": "Kirkwood",
   "day": "2026-12-28",
-  "inches": 0
+  "inches": 6
  },
  {
   "resort": "Kirkwood",
   "day": "2026-12-29",
-  "inches": 12.2
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-30",
-  "inches": 41
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-31",
   "inches": 18
  },
  {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-25",
-  "inches": 5.9
+  "resort": "Kirkwood",
+  "day": "2026-12-30",
+  "inches": 62
+ },
+ {
+  "resort": "Kirkwood",
+  "day": "2026-12-31",
+  "inches": 42
+ },
+ {
+  "resort": "Kirkwood",
+  "day": "2027-01-01",
+  "inches": 21
+ },
+ {
+  "resort": "Kirkwood",
+  "day": "2027-01-02",
+  "inches": 0.4
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-26",
+  "inches": 7
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-28",
+  "inches": 0.8
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-29",
+  "inches": 10
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-30",
+  "inches": 55
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2026-12-31",
+  "inches": 41
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2027-01-01",
+  "inches": 18
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "day": "2027-01-02",
+  "inches": 0
  },
  {
   "resort": "Sugar Bowl",
   "day": "2026-12-26",
-  "inches": 9.4
+  "inches": 19
  },
  {
   "resort": "Sugar Bowl",
@@ -87,27 +92,37 @@
  {
   "resort": "Sugar Bowl",
   "day": "2026-12-28",
-  "inches": 9.4
+  "inches": 4
  },
  {
   "resort": "Sugar Bowl",
   "day": "2026-12-29",
-  "inches": 9.8
+  "inches": 19
  },
  {
   "resort": "Sugar Bowl",
   "day": "2026-12-30",
-  "inches": 45.3
+  "inches": 55
  },
  {
-  "resort": "Northstar",
-  "day": "2026-12-25",
-  "inches": 1.6
+  "resort": "Sugar Bowl",
+  "day": "2026-12-31",
+  "inches": 38
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2027-01-01",
+  "inches": 21
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2027-01-02",
+  "inches": 0.2
  },
  {
   "resort": "Northstar",
   "day": "2026-12-26",
-  "inches": 14.6
+  "inches": 12
  },
  {
   "resort": "Northstar",
@@ -117,122 +132,117 @@
  {
   "resort": "Northstar",
   "day": "2026-12-28",
-  "inches": 0
+  "inches": 2
  },
  {
   "resort": "Northstar",
   "day": "2026-12-29",
-  "inches": 9.4
+  "inches": 12
  },
  {
   "resort": "Northstar",
   "day": "2026-12-30",
+  "inches": 42
+ },
+ {
+  "resort": "Northstar",
+  "day": "2026-12-31",
   "inches": 28
  },
  {
   "resort": "Northstar",
+  "day": "2027-01-01",
+  "inches": 10
+ },
+ {
+  "resort": "Northstar",
+  "day": "2027-01-02",
+  "inches": 0.1
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2026-12-26",
+  "inches": 11
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2026-12-27",
+  "inches": 0
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2026-12-28",
+  "inches": 2
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2026-12-29",
+  "inches": 9
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2026-12-30",
+  "inches": 41
+ },
+ {
+  "resort": "Heavenly",
   "day": "2026-12-31",
-  "inches": 22
+  "inches": 29
  },
  {
-  "resort": "Mt. Baker",
-  "day": "2026-12-25",
-  "inches": 1.2
+  "resort": "Heavenly",
+  "day": "2027-01-01",
+  "inches": 12
  },
  {
-  "resort": "Mt. Baker",
-  "day": "2026-12-26",
-  "inches": 9.1
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-27",
-  "inches": 0.4
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-28",
-  "inches": 2.0
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-29",
-  "inches": 2.0
- },
- {
-  "resort": "Mt. Baker",
-  "day": "2026-12-30",
-  "inches": 3.1
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-25",
-  "inches": 3.5
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-26",
-  "inches": 5.9
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-27",
+  "resort": "Heavenly",
+  "day": "2027-01-02",
   "inches": 0
  },
  {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-28",
-  "inches": 1.6
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-29",
-  "inches": 2.8
- },
- {
-  "resort": "Crystal Mountain",
-  "day": "2026-12-30",
-  "inches": 3.5
- },
- {
-  "resort": "Stevens Pass",
-  "day": "2026-12-25",
-  "inches": 1.2
- },
- {
   "resort": "Stevens Pass",
   "day": "2026-12-26",
-  "inches": 8.7
+  "inches": 4
  },
  {
   "resort": "Stevens Pass",
   "day": "2026-12-27",
-  "inches": 0.4
+  "inches": 1
  },
  {
   "resort": "Stevens Pass",
   "day": "2026-12-28",
-  "inches": 2.4
+  "inches": 0.5
  },
  {
   "resort": "Stevens Pass",
   "day": "2026-12-29",
-  "inches": 2.0
+  "inches": 2
  },
  {
   "resort": "Stevens Pass",
   "day": "2026-12-30",
-  "inches": 1.2
+  "inches": 2
  },
  {
-  "resort": "Mt. Bachelor",
-  "day": "2026-12-25",
-  "inches": 0.8
+  "resort": "Stevens Pass",
+  "day": "2026-12-31",
+  "inches": 2
+ },
+ {
+  "resort": "Stevens Pass",
+  "day": "2027-01-01",
+  "inches": 1
+ },
+ {
+  "resort": "Stevens Pass",
+  "day": "2027-01-02",
+  "inches": 0.1
  },
  {
   "resort": "Mt. Bachelor",
   "day": "2026-12-26",
-  "inches": 4.7
+  "inches": 9
  },
  {
   "resort": "Mt. Bachelor",
@@ -242,41 +252,31 @@
  {
   "resort": "Mt. Bachelor",
   "day": "2026-12-28",
-  "inches": 2.0
+  "inches": 2
  },
  {
   "resort": "Mt. Bachelor",
   "day": "2026-12-29",
-  "inches": 2.0
+  "inches": 3
  },
  {
   "resort": "Mt. Bachelor",
   "day": "2026-12-30",
-  "inches": 3.1
+  "inches": 5
  },
  {
-  "resort": "Heavenly",
-  "day": "2026-12-25",
+  "resort": "Mt. Bachelor",
+  "day": "2026-12-31",
+  "inches": 2
+ },
+ {
+  "resort": "Mt. Bachelor",
+  "day": "2027-01-01",
+  "inches": 4
+ },
+ {
+  "resort": "Mt. Bachelor",
+  "day": "2027-01-02",
   "inches": 0
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-26",
-  "inches": 8.7
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-27",
-  "inches": 0
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-28",
-  "inches": 0
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-29",
-  "inches": 5.1
  }
 ]

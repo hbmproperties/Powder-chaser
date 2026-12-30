@@ -1,15 +1,15 @@
 [
  {
-  "updated": "2026-12-28",
-  "headline": "Kirkwood and Sugar Bowl (92) and Mammoth (90) are Bottomless and Palisades, Northstar and Heavenly are Firing as the Sierra storm peaks Wed Dec 30; everywhere else is Corduroy or Bail.",
+  "updated": "2026-12-29",
+  "headline": "Kirkwood and Sugar Bowl (92) and Mammoth (90) stay Bottomless and Palisades, Northstar and Heavenly stay Firing as the Sierra storm hits Tue night–Thu; everywhere else is Corduroy or Bail.",
   "top_resort": "Kirkwood",
   "level": "Bottomless",
   "score": 92,
-  "storm": "Sierra: snow builds Tue Dec 29, peaks Wed Dec 30, continues through Fri Jan 1 (OnTheSnow 8-day: Kirkwood 134\", Sugar Bowl 131\", Palisades 92\", Northstar 79\", Heavenly 72\"; Mammoth 84\" in 6 days on snow-forecast.com); clear and cold Sat Jan 2, second storm Sun–Mon Jan 3–4. PNW 4–17\" this week; Utah 6–24\" with NYE uncertain; Sun Valley 18–27\"; Northeast storm Mon Dec 28; Colorado and New Mexico mostly dry until Sat.",
+  "storm": "Sierra: storm Tue PM Dec 29 through Thu Dec 31, light Fri, break Sat Jan 2, next storm Sun Jan 3. Mammoth ~68\" Tue–Thu (snow-forecast.com, Dec 29); Tahoe second half downgraded (OpenSnow Dec 29), 7-day Kirkwood 71–103\", Palisades 68–95\" (Snow Before You Go, Dec 28). Elsewhere: Utah 5–19\" (NYE + weekend), Sun Valley 18–24\", Jackson 9–20\", Mt. Baker 10–20\", Northeast 6–17\", Colorado/New Mexico 1–7\" from Sat.",
   "window": "Kirkwood: Fri Jan 1 – Mon Jan 4; Mammoth: Fri Jan 1 – Sun Jan 3; Sugar Bowl: Fri Jan 1 – Mon Jan 4",
-  "confidence": "Medium-high for the Sierra: fresh OnTheSnow daily forecasts (Dec 28) for five Sierra resorts agree with snow-forecast.com for Kirkwood and Mammoth. Low elsewhere: individual resort pages could not be fetched tonight, so other regions keep earlier conditions and scores (Snow Before You Go Dec 27 ranges added to notes). Trip prices reused from earlier runs (same windows; fares first seen Dec 21).",
+  "confidence": "Medium for the Sierra, low elsewhere: resort pages could not be fetched tonight (OnTheSnow blocked or months stale), so forecasts come from regional sources (snow-forecast.com Mammoth, OpenSnow Dec 29, Snow Before You Go Dec 28) and Tahoe 72-hr totals are conservative estimates. On-mountain conditions are from earlier reports. Trip prices reused from earlier runs (fares first seen Dec 21).",
   "priced": "Kirkwood, Mammoth Mountain and Sugar Bowl from LA, NYC, Miami and Atlanta (Palisades, Northstar and Heavenly are Firing but not priced: limit of 3)",
   "prices": "estimates",
-  "epic_alert": "Kirkwood 92/100 Bottomless · 88\" Wed–Fri Dec 30–Jan 1"
+  "epic_alert": "Kirkwood 92/100 Bottomless · 46\"+ Tue–Thu Dec 29–31 (est.)"
  }
 ]

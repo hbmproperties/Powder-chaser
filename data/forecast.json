@@ -1,93 +1,8 @@
 [
  {
-  "resort": "Kirkwood",
-  "day": "2026-12-28",
-  "inches": 2
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-29",
-  "inches": 18
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-30",
-  "inches": 47
- },
- {
-  "resort": "Kirkwood",
-  "day": "2026-12-31",
-  "inches": 22
- },
- {
-  "resort": "Kirkwood",
-  "day": "2027-01-01",
-  "inches": 19
- },
- {
-  "resort": "Kirkwood",
-  "day": "2027-01-02",
-  "inches": 0.4
- },
- {
-  "resort": "Kirkwood",
-  "day": "2027-01-03",
-  "inches": 6
- },
- {
-  "resort": "Kirkwood",
-  "day": "2027-01-04",
-  "inches": 20
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-28",
-  "inches": 2
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-29",
-  "inches": 18
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-30",
-  "inches": 41
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2026-12-31",
-  "inches": 18
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2027-01-01",
-  "inches": 14
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2027-01-02",
-  "inches": 0.2
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2027-01-03",
-  "inches": 10
- },
- {
-  "resort": "Sugar Bowl",
-  "day": "2027-01-04",
-  "inches": 28
- },
- {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-28",
-  "inches": 2.0
- },
- {
   "resort": "Mammoth Mountain",
   "day": "2026-12-29",
-  "inches": 14.2
+  "inches": 19.7
  },
  {
   "resort": "Mammoth Mountain",
@@ -97,12 +12,12 @@
  {
   "resort": "Mammoth Mountain",
   "day": "2026-12-31",
-  "inches": 22.4
+  "inches": 16.9
  },
  {
   "resort": "Mammoth Mountain",
   "day": "2027-01-01",
-  "inches": 13.4
+  "inches": 4.7
  },
  {
   "resort": "Mammoth Mountain",
@@ -110,123 +25,8 @@
   "inches": 0
  },
  {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-28",
-  "inches": 1
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-29",
-  "inches": 12
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-30",
-  "inches": 29
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2026-12-31",
-  "inches": 12
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2027-01-01",
-  "inches": 10
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2027-01-02",
-  "inches": 0.2
- },
- {
-  "resort": "Palisades Tahoe",
+  "resort": "Mammoth Mountain",
   "day": "2027-01-03",
-  "inches": 6
- },
- {
-  "resort": "Palisades Tahoe",
-  "day": "2027-01-04",
-  "inches": 22
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-28",
-  "inches": 1
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-29",
-  "inches": 11
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-30",
-  "inches": 27
- },
- {
-  "resort": "Northstar",
-  "day": "2026-12-31",
-  "inches": 11
- },
- {
-  "resort": "Northstar",
-  "day": "2027-01-01",
-  "inches": 9
- },
- {
-  "resort": "Northstar",
-  "day": "2027-01-02",
-  "inches": 0
- },
- {
-  "resort": "Northstar",
-  "day": "2027-01-03",
-  "inches": 3
- },
- {
-  "resort": "Northstar",
-  "day": "2027-01-04",
-  "inches": 17
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-28",
-  "inches": 0.8
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-29",
-  "inches": 7
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-30",
-  "inches": 27
- },
- {
-  "resort": "Heavenly",
-  "day": "2026-12-31",
-  "inches": 12
- },
- {
-  "resort": "Heavenly",
-  "day": "2027-01-01",
-  "inches": 14
- },
- {
-  "resort": "Heavenly",
-  "day": "2027-01-02",
-  "inches": 0
- },
- {
-  "resort": "Heavenly",
-  "day": "2027-01-03",
-  "inches": 0.9
- },
- {
-  "resort": "Heavenly",
-  "day": "2027-01-04",
-  "inches": 10
+  "inches": 9.1
  }
 ]

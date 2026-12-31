@@ -1,32 +1,362 @@
 [
  {
-  "resort": "Mammoth Mountain",
-  "day": "2026-12-29",
-  "inches": 19.7
- },
- {
-  "resort": "Mammoth Mountain",
+  "resort": "Kirkwood",
   "day": "2026-12-30",
-  "inches": 31.5
+  "inches": 45
  },
  {
-  "resort": "Mammoth Mountain",
+  "resort": "Kirkwood",
   "day": "2026-12-31",
-  "inches": 16.9
+  "inches": 26
  },
  {
-  "resort": "Mammoth Mountain",
+  "resort": "Kirkwood",
   "day": "2027-01-01",
-  "inches": 4.7
+  "inches": 11
  },
  {
-  "resort": "Mammoth Mountain",
+  "resort": "Kirkwood",
   "day": "2027-01-02",
   "inches": 0
  },
  {
-  "resort": "Mammoth Mountain",
+  "resort": "Kirkwood",
   "day": "2027-01-03",
-  "inches": 9.1
+  "inches": 17
+ },
+ {
+  "resort": "Kirkwood",
+  "day": "2027-01-04",
+  "inches": 2
+ },
+ {
+  "resort": "Kirkwood",
+  "day": "2027-01-05",
+  "inches": 7
+ },
+ {
+  "resort": "Kirkwood",
+  "day": "2027-01-06",
+  "inches": 1
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2026-12-30",
+  "inches": 35
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2026-12-31",
+  "inches": 21
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2027-01-01",
+  "inches": 5
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2027-01-02",
+  "inches": 0
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2027-01-03",
+  "inches": 17
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2027-01-04",
+  "inches": 3
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2027-01-05",
+  "inches": 9
+ },
+ {
+  "resort": "Sugar Bowl",
+  "day": "2027-01-06",
+  "inches": 1
+ },
+ {
+  "resort": "Palisades Tahoe",
+  "day": "2026-12-30",
+  "inches": 23
+ },
+ {
+  "resort": "Palisades Tahoe",
+  "day": "2026-12-31",
+  "inches": 15
+ },
+ {
+  "resort": "Palisades Tahoe",
+  "day": "2027-01-01",
+  "inches": 5
+ },
+ {
+  "resort": "Palisades Tahoe",
+  "day": "2027-01-02",
+  "inches": 0
+ },
+ {
+  "resort": "Palisades Tahoe",
+  "day": "2027-01-03",
+  "inches": 17
+ },
+ {
+  "resort": "Palisades Tahoe",
+  "day": "2027-01-04",
+  "inches": 4
+ },
+ {
+  "resort": "Palisades Tahoe",
+  "day": "2027-01-05",
+  "inches": 5
+ },
+ {
+  "resort": "Palisades Tahoe",
+  "day": "2027-01-06",
+  "inches": 0.1
+ },
+ {
+  "resort": "Northstar",
+  "day": "2026-12-30",
+  "inches": 24
+ },
+ {
+  "resort": "Northstar",
+  "day": "2026-12-31",
+  "inches": 14
+ },
+ {
+  "resort": "Northstar",
+  "day": "2027-01-01",
+  "inches": 5
+ },
+ {
+  "resort": "Northstar",
+  "day": "2027-01-02",
+  "inches": 0
+ },
+ {
+  "resort": "Northstar",
+  "day": "2027-01-03",
+  "inches": 11
+ },
+ {
+  "resort": "Northstar",
+  "day": "2027-01-04",
+  "inches": 0.8
+ },
+ {
+  "resort": "Northstar",
+  "day": "2027-01-05",
+  "inches": 4
+ },
+ {
+  "resort": "Northstar",
+  "day": "2027-01-06",
+  "inches": 0.2
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2026-12-30",
+  "inches": 29
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2026-12-31",
+  "inches": 16
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2027-01-01",
+  "inches": 9
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2027-01-02",
+  "inches": 0
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2027-01-03",
+  "inches": 7
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2027-01-04",
+  "inches": 0.2
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2027-01-05",
+  "inches": 4
+ },
+ {
+  "resort": "Heavenly",
+  "day": "2027-01-06",
+  "inches": 0.4
+ },
+ {
+  "resort": "Sun Valley",
+  "day": "2026-12-30",
+  "inches": 15
+ },
+ {
+  "resort": "Sun Valley",
+  "day": "2026-12-31",
+  "inches": 3
+ },
+ {
+  "resort": "Sun Valley",
+  "day": "2027-01-01",
+  "inches": 6
+ },
+ {
+  "resort": "Sun Valley",
+  "day": "2027-01-02",
+  "inches": 10
+ },
+ {
+  "resort": "Sun Valley",
+  "day": "2027-01-03",
+  "inches": 2
+ },
+ {
+  "resort": "Sun Valley",
+  "day": "2027-01-04",
+  "inches": 0.5
+ },
+ {
+  "resort": "Sun Valley",
+  "day": "2027-01-05",
+  "inches": 1
+ },
+ {
+  "resort": "Sun Valley",
+  "day": "2027-01-06",
+  "inches": 3
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-30",
+  "inches": 0.8
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2026-12-31",
+  "inches": 4
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2027-01-01",
+  "inches": 3
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2027-01-02",
+  "inches": 4
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2027-01-03",
+  "inches": 0.8
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2027-01-04",
+  "inches": 1
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2027-01-05",
+  "inches": 0.2
+ },
+ {
+  "resort": "Snowbasin",
+  "day": "2027-01-06",
+  "inches": 0.2
+ },
+ {
+  "resort": "Big Sky",
+  "day": "2026-12-30",
+  "inches": 0.3
+ },
+ {
+  "resort": "Big Sky",
+  "day": "2026-12-31",
+  "inches": 2
+ },
+ {
+  "resort": "Big Sky",
+  "day": "2027-01-01",
+  "inches": 2
+ },
+ {
+  "resort": "Big Sky",
+  "day": "2027-01-02",
+  "inches": 0.9
+ },
+ {
+  "resort": "Big Sky",
+  "day": "2027-01-03",
+  "inches": 0
+ },
+ {
+  "resort": "Big Sky",
+  "day": "2027-01-04",
+  "inches": 1
+ },
+ {
+  "resort": "Big Sky",
+  "day": "2027-01-05",
+  "inches": 0
+ },
+ {
+  "resort": "Big Sky",
+  "day": "2027-01-06",
+  "inches": 0.1
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-30",
+  "inches": 0
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2026-12-31",
+  "inches": 0
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2027-01-01",
+  "inches": 0
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2027-01-02",
+  "inches": 0.5
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2027-01-03",
+  "inches": 3
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2027-01-04",
+  "inches": 0
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2027-01-05",
+  "inches": 0
+ },
+ {
+  "resort": "Arapahoe Basin",
+  "day": "2027-01-06",
+  "inches": 0
  }
 ]

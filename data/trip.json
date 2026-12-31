@@ -1,275 +1,5 @@
 [
  {
-  "resort": "Mammoth Mountain",
-  "origin": "LA",
-  "item": "Flight option 1",
-  "choice": "JSX · BUR–RNO nonstop + ~3 hr drive",
-  "price": 1038,
-  "unit": "person",
-  "detail": "Est. — Out Fri Jan 1, back Sun Jan 3; then US-395 to Mammoth (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "LA",
-  "item": "Flight option 2",
-  "choice": "Advanced Air · HHR–MMH nonstop",
-  "price": 575,
-  "unit": "person",
-  "detail": "Est. — ~1 hr; Expedia shows $569–580 round trip for Dec 31–Jan 1; Thu–Sun service, free LAX–HHR shuttle"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "LA",
-  "item": "Flight option 3",
-  "choice": "United · LAX–RNO nonstop + ~3 hr drive",
-  "price": 815,
-  "unit": "person",
-  "detail": "Est. — Out Fri Jan 1, back Sun Jan 3 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "LA",
-  "item": "Hotel 1",
-  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
-  "price": 748,
-  "unit": "room",
-  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "LA",
-  "item": "Hotel 2",
-  "choice": "Mammoth Mountain Inn",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; across from Main Lodge lifts"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "LA",
-  "item": "Hotel 3",
-  "choice": "Alpenhof Lodge",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; across the street from the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "LA",
-  "item": "Hotel 4",
-  "choice": "Juniper Springs Resort (condo-style suites)",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "LA",
-  "item": "Hotel 5",
-  "choice": "The Village Lodge (condo-style suites)",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; at the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "LA",
-  "item": "Lift ticket",
-  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
-  "price": 627,
-  "unit": "person",
-  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "NYC",
-  "item": "Flight option 1",
-  "choice": "JetBlue · JFK–RNO nonstop + ~3 hr drive",
-  "price": 1484,
-  "unit": "person",
-  "detail": "Est. — Only nonstop; American 1 stop ~$861 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "NYC",
-  "item": "Hotel 1",
-  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
-  "price": 748,
-  "unit": "room",
-  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "NYC",
-  "item": "Hotel 2",
-  "choice": "Mammoth Mountain Inn",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; across from Main Lodge lifts"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "NYC",
-  "item": "Hotel 3",
-  "choice": "Alpenhof Lodge",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; across the street from the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "NYC",
-  "item": "Hotel 4",
-  "choice": "Juniper Springs Resort (condo-style suites)",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "NYC",
-  "item": "Hotel 5",
-  "choice": "The Village Lodge (condo-style suites)",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; at the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "NYC",
-  "item": "Lift ticket",
-  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
-  "price": 627,
-  "unit": "person",
-  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "MIA",
-  "item": "Flight option 1",
-  "choice": "American · MIA–RNO, 1 stop + ~3 hr drive",
-  "price": 615,
-  "unit": "person",
-  "detail": "Est. — No nonstop; cheapest (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "MIA",
-  "item": "Hotel 1",
-  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
-  "price": 748,
-  "unit": "room",
-  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "MIA",
-  "item": "Hotel 2",
-  "choice": "Mammoth Mountain Inn",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; across from Main Lodge lifts"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "MIA",
-  "item": "Hotel 3",
-  "choice": "Alpenhof Lodge",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; across the street from the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "MIA",
-  "item": "Hotel 4",
-  "choice": "Juniper Springs Resort (condo-style suites)",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "MIA",
-  "item": "Hotel 5",
-  "choice": "The Village Lodge (condo-style suites)",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; at the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "MIA",
-  "item": "Lift ticket",
-  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
-  "price": 627,
-  "unit": "person",
-  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "ATL",
-  "item": "Flight option 1",
-  "choice": "Delta · ATL–RNO nonstop + ~3 hr drive",
-  "price": 1307,
-  "unit": "person",
-  "detail": "Est. — Evening flight; Frontier 1 stop ~$1,025 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "ATL",
-  "item": "Hotel 1",
-  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
-  "price": 748,
-  "unit": "room",
-  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "ATL",
-  "item": "Hotel 2",
-  "choice": "Mammoth Mountain Inn",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; across from Main Lodge lifts"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "ATL",
-  "item": "Hotel 3",
-  "choice": "Alpenhof Lodge",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; across the street from the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "ATL",
-  "item": "Hotel 4",
-  "choice": "Juniper Springs Resort (condo-style suites)",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "ATL",
-  "item": "Hotel 5",
-  "choice": "The Village Lodge (condo-style suites)",
-  "price": null,
-  "unit": "room",
-  "detail": "Est. — no rate found; at the Village Gondola"
- },
- {
-  "resort": "Mammoth Mountain",
-  "origin": "ATL",
-  "item": "Lift ticket",
-  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
-  "price": 627,
-  "unit": "person",
-  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
- },
- {
   "resort": "Kirkwood",
   "origin": "LA",
   "item": "Flight option 1",
@@ -808,5 +538,275 @@
   "price": 427,
   "unit": "person",
   "detail": "Est. — online starting rates $164 Sat/holiday × 2 + $99 Mon (prices flex with demand; window $249/$189). Limited day tickets drop daily; no reservation needed. Mountain Collective; not Ikon/Epic"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Flight option 1",
+  "choice": "JSX · BUR–RNO nonstop + ~3 hr drive",
+  "price": 1038,
+  "unit": "person",
+  "detail": "Est. — Out Fri Jan 1, back Sun Jan 3; then US-395 to Mammoth (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Flight option 2",
+  "choice": "Advanced Air · HHR–MMH nonstop",
+  "price": 575,
+  "unit": "person",
+  "detail": "Est. — ~1 hr; Expedia shows $569–580 round trip for Dec 31–Jan 1; Thu–Sun service, free LAX–HHR shuttle"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Flight option 3",
+  "choice": "United · LAX–RNO nonstop + ~3 hr drive",
+  "price": 815,
+  "unit": "person",
+  "detail": "Est. — Out Fri Jan 1, back Sun Jan 3 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 1",
+  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
+  "price": 748,
+  "unit": "room",
+  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 2",
+  "choice": "Mammoth Mountain Inn",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across from Main Lodge lifts"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 3",
+  "choice": "Alpenhof Lodge",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across the street from the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 4",
+  "choice": "Juniper Springs Resort (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Hotel 5",
+  "choice": "The Village Lodge (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; at the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "LA",
+  "item": "Lift ticket",
+  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
+  "price": 627,
+  "unit": "person",
+  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Flight option 1",
+  "choice": "JetBlue · JFK–RNO nonstop + ~3 hr drive",
+  "price": 1484,
+  "unit": "person",
+  "detail": "Est. — Only nonstop; American 1 stop ~$861 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 1",
+  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
+  "price": 748,
+  "unit": "room",
+  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 2",
+  "choice": "Mammoth Mountain Inn",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across from Main Lodge lifts"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 3",
+  "choice": "Alpenhof Lodge",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across the street from the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 4",
+  "choice": "Juniper Springs Resort (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Hotel 5",
+  "choice": "The Village Lodge (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; at the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "NYC",
+  "item": "Lift ticket",
+  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
+  "price": 627,
+  "unit": "person",
+  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Flight option 1",
+  "choice": "American · MIA–RNO, 1 stop + ~3 hr drive",
+  "price": 615,
+  "unit": "person",
+  "detail": "Est. — No nonstop; cheapest (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 1",
+  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
+  "price": 748,
+  "unit": "room",
+  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 2",
+  "choice": "Mammoth Mountain Inn",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across from Main Lodge lifts"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 3",
+  "choice": "Alpenhof Lodge",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across the street from the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 4",
+  "choice": "Juniper Springs Resort (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Hotel 5",
+  "choice": "The Village Lodge (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; at the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "MIA",
+  "item": "Lift ticket",
+  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
+  "price": 627,
+  "unit": "person",
+  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Flight option 1",
+  "choice": "Delta · ATL–RNO nonstop + ~3 hr drive",
+  "price": 1307,
+  "unit": "person",
+  "detail": "Est. — Evening flight; Frontier 1 stop ~$1,025 (fare seen Dec 21 for Dec 27–30 travel; Jan 1–3 not rechecked)"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 1",
+  "choice": "The Westin Monache Resort (4-star, 8.3/10)",
+  "price": 748,
+  "unit": "room",
+  "detail": "Est. — $374/night (Kayak Fri–Sat average) × 2 nights, before tax; holiday rates likely higher. ~110 yd to the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 2",
+  "choice": "Mammoth Mountain Inn",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across from Main Lodge lifts"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 3",
+  "choice": "Alpenhof Lodge",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; across the street from the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 4",
+  "choice": "Juniper Springs Resort (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; ski-in/ski-out at Eagle Lodge"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Hotel 5",
+  "choice": "The Village Lodge (condo-style suites)",
+  "price": null,
+  "unit": "room",
+  "detail": "Est. — no rate found; at the Village Gondola"
+ },
+ {
+  "resort": "Mammoth Mountain",
+  "origin": "ATL",
+  "item": "Lift ticket",
+  "choice": "3 days, Fri–Sun Jan 1–3 (adult)",
+  "price": 627,
+  "unit": "person",
+  "detail": "Est. — $209/day online peak rate × 3 (SnowBrains Dec 26 snapshot; window $269). Limited quantities online. On Ikon; Ikon Base blackouts Dec 26–30 don't hit Jan 1–3"
  }
 ]

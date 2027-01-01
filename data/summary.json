@@ -1,15 +1,15 @@
 [
  {
-  "updated": "2026-12-30",
-  "headline": "Kirkwood and Sugar Bowl (92) and Mammoth (90) stay Bottomless and Palisades, Northstar and Heavenly stay Firing as the Sierra storm peaks Wed–Thu; Utah and Sun Valley are Corduroy, everywhere else Corduroy or Bail.",
+  "updated": "2026-12-31",
+  "headline": "No Bottomless tonight: Kirkwood (82), Mammoth (78) and Sugar Bowl (75) are Firing as the NYE Sierra storm wraps up Jan 1; Palisades, Northstar, Utah, the Tetons and the PNW are Corduroy, Colorado and the Northeast Bail.",
   "top_resort": "Kirkwood",
-  "level": "Bottomless",
-  "score": 92,
-  "storm": "Sierra: storm peaks Wed Dec 30–Thu Dec 31, tapering Fri, dry/bluebird Sat Jan 2, reload Sun Jan 3. OnTheSnow (Dec 30) 72-hr: Kirkwood 82\", Sugar Bowl 61\", Heavenly 54\", Palisades 43\", Northstar 43\"; Snow Before You Go (Dec 30) is lower (Kirkwood ~47\", Mammoth 24–70\"). Gusts 70–90 mph today. Elsewhere: Utah est. 12–15\" NYE–Jan 1, Sun Valley 20–24\", Jackson ~12\", PNW 5–8\", Colorado/New Mexico 2–5\" from Sat, Northeast 0–2\".",
-  "window": "Kirkwood: Fri Jan 1 – Mon Jan 4; Sugar Bowl: Fri Jan 1 – Mon Jan 4; Mammoth: Fri Jan 1 – Sun Jan 3",
-  "confidence": "Medium for the Sierra (two current sources agree on a huge storm but differ on totals; 72-hr figures use the lower one). Low elsewhere: many OnTheSnow pages served months-old copies tonight, so Utah, Colorado, PNW and Northeast totals come from Snow Before You Go (Dec 30) ranges, and most on-mountain conditions are from earlier reports. Trip prices reused from earlier runs (fares first seen Dec 21; Jan 1 fares likely higher now).",
-  "priced": "Kirkwood, Sugar Bowl and Mammoth Mountain from LA, NYC, Miami and Atlanta (Palisades, Northstar and Heavenly are Firing but not priced: limit of 3)",
+  "level": "Firing",
+  "score": 82,
+  "storm": "Sierra: NYE storm heavy today, tapering Jan 1, dry/bluebird Sat Jan 2, reload Sun Jan 3, more Jan 5–7. OTS (Dec 31): Kirkwood today 13–20\" + Jan 1 1–6\", Sun 7–10\"; Mammoth today 9–30\" + Jan 1 4–12\"; Palisades today 10–16\", Sun 7–15\". Snow-Forecast Kirkwood ~22\" Thu PM–Sat. Utah 2–19\" today + 3–8\" Jan 1; Jackson 4–10\" + 3–10\"; PNW 10–34\" over 7 days mostly Jan 5–7; Colorado/NM under 5\"; Northeast dry.",
+  "window": "Kirkwood: Fri Jan 1 – Mon Jan 4; Mammoth: Fri Jan 1 – Sun Jan 3; Sugar Bowl: Fri Jan 1 – Mon Jan 4",
+  "confidence": "Medium for the Sierra (two current sources, wide ranges; 72-hr totals use the low end). Low elsewhere: per-resort OnTheSnow pages were blocked or months-stale tonight, so forecasts come from OnTheSnow's Dec 31 regional roundup and OpenSnow (Dec 30), and on-mountain conditions are carried over from Dec 26–30 reports. Trip prices reused from earlier runs (fares first seen Dec 21; Jan 1 fares likely higher).",
+  "priced": "Kirkwood, Mammoth Mountain and Sugar Bowl from LA, NYC, Miami and Atlanta (prices carried over, not rechecked tonight)",
   "prices": "estimates",
-  "epic_alert": "Kirkwood 92/100 Bottomless · 47–82\" Wed–Fri Dec 30–Jan 1 (est.)"
+  "epic_alert": null
  }
 ]
